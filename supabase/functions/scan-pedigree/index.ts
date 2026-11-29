@@ -588,6 +588,88 @@ function parseColumns(parsed: JsonObject): Box[][] {
 }
 
 // ---------------------------------------------------------------------------------
+// Modus "rings": Ringnummern von einem Impfzeugnis / Befund lesen (Gesundheit → Abgleich)
+// Aufruf: { mode: "rings", imageData, mediaType, pdfText }  ·  Test: { mode: "rings-ping" }
+// ---------------------------------------------------------------------------------
+const RINGS_PROMPT = `Du liest eine tierärztliche Bescheinigung für Brieftauben (Impfbescheinigung, Behandlungs- oder Laborbefund).
+
+AUFGABE: Gib ALLE Ringnummern der Tauben aus, die auf dem Dokument aufgeführt sind - Zeichen für Zeichen so wie gedruckt bzw. handschriftlich eingetragen (z.B. DE-04987-25-001, DE 06559 24 123, 06559-24-77, NL-25-1234567, B-24-6012345).
+- Jede Ringnummer genau einmal, in der Reihenfolge auf dem Blatt (Tabellen zeilenweise von links nach rechts, Spalten von oben nach unten).
+- Bereiche wie "DE-06559-25-101 bis 120" oder "101-120" NICHT ausschreiben, sondern als ein Eintrag in "ranges" ausgeben (from/to wie gedruckt).
+- Keine Telefonnummern, Postleitzahlen, Chargennummern, Zulassungs- oder Mitgliedsnummern, Datumsangaben als Ringnummer ausgeben.
+- Unleserliche Ringnummern trotzdem so gut wie möglich ausgeben und in "unclear" zusätzlich aufführen.
+Zusätzlich, falls vorhanden (sonst null): date (Impf-/Behandlungsdatum als JJJJ-MM-TT), product (Impfstoff/Mittel), batch (Charge), vet (Tierarzt/Praxis), holder (Tierhalter/Züchter), count (angegebene Anzahl Tauben als Zahl).
+Antworte NUR mit JSON.`;
+
+const RINGS_SCHEMA = {
+  type: "OBJECT",
+  properties: {
+    rings: { type: "ARRAY", items: { type: "STRING" } },
+    ranges: { type: "ARRAY", items: { type: "OBJECT", properties: { from: { type: "STRING" }, to: { type: "STRING" } } } },
+    unclear: { type: "ARRAY", items: { type: "STRING" } },
+    date: { type: "STRING", nullable: true },
+    product: { type: "STRING", nullable: true },
+    batch: { type: "STRING", nullable: true },
+    vet: { type: "STRING", nullable: true },
+    holder: { type: "STRING", nullable: true },
+    count: { type: "INTEGER", nullable: true },
+  },
+  required: ["rings"],
+};
+
+async function handleRings(body: JsonObject): Promise<JsonObject> {
+  const images: { data: string; type: string }[] = [];
+  if (Array.isArray(body.images)) {
+    for (const im of body.images as JsonObject[]) {
+      const d = stringOrNull(im?.data);
+      if (d) images.push({ data: d, type: stringOrNull(im?.type) ?? "image/jpeg" });
+    }
+  }
+  const single = stringOrNull(body.imageData);
+  if (single) images.push({ data: single, type: stringOrNull(body.mediaType) ?? "image/jpeg" });
+  const pdfText = (stringOrNull(body.pdfText) ?? "").slice(0, 20000);
+  if (!images.length && !pdfText) throw new Error("Kein Dokument übermittelt");
+  if (!GEMINI_KEY) throw new Error("GEMINI_API_KEY nicht konfiguriert");
+  const prompt = RINGS_PROMPT + (pdfText ? `\n\nTEXT AUS DER PDF-TEXTEBENE (fehlerfrei, Ringnummern bevorzugt hieraus übernehmen):\n"""\n${pdfText}\n"""` : "");
+  const parts: JsonObject[] = images.slice(0, 6).map((im) => ({ inline_data: { mime_type: im.type, data: im.data } }));
+  parts.push({ text: prompt });
+  let lastErr = "";
+  for (const model of MODELS) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      if (attempt > 0) await new Promise((r) => setTimeout(r, 2500));
+      try {
+        const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_KEY}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ contents: [{ parts }], generationConfig: { temperature: 0, maxOutputTokens: 16384, responseMimeType: "application/json", responseSchema: RINGS_SCHEMA } }),
+        });
+        if (!resp.ok) {
+          lastErr = `${model} HTTP ${resp.status}: ${(await resp.text()).slice(0, 300)}`;
+          if (resp.status === 503 || resp.status === 429) continue;
+          break;
+        }
+        const data = await resp.json();
+        const raw = data?.candidates?.[0]?.content?.parts?.map((p: JsonObject) => String(p.text ?? "")).join("") ?? "";
+        const parsed = parseModelJson(raw);
+        const list = (v: unknown) => (Array.isArray(v) ? v.map((x) => stringOrNull(x)).filter((x): x is string => !!x) : []);
+        const ranges = Array.isArray(parsed.ranges)
+          ? (parsed.ranges as JsonObject[]).map((r) => ({ from: stringOrNull(r?.from), to: stringOrNull(r?.to) })).filter((r) => r.from && r.to)
+          : [];
+        return {
+          ringsMode: true, model,
+          rings: [...new Set(list(parsed.rings))], ranges, unclear: list(parsed.unclear),
+          date: stringOrNull(parsed.date), product: stringOrNull(parsed.product), batch: stringOrNull(parsed.batch),
+          vet: stringOrNull(parsed.vet), holder: stringOrNull(parsed.holder), count: intOrNull(parsed.count),
+        };
+      } catch (e) {
+        lastErr = `${model}: ${String(e)}`;
+      }
+    }
+  }
+  throw new Error(lastErr || "Ringnummern konnten nicht gelesen werden");
+}
+
+// ---------------------------------------------------------------------------------
 // HTTP-Handler (alles oberhalb davon ist reine Logik)
 // ---------------------------------------------------------------------------------
 // ==SERVER==
@@ -596,6 +678,13 @@ serve(async (req: Request): Promise<Response> => {
 
   try {
     const body = await req.json();
+    if (body?.mode === "rings-ping") {
+      return new Response(JSON.stringify({ ok: true, data: { ringsMode: true } }), { headers: { ...CORS, "Content-Type": "application/json" } });
+    }
+    if (body?.mode === "rings") {
+      const data = await handleRings(body as JsonObject);
+      return new Response(JSON.stringify({ ok: true, data }), { headers: { ...CORS, "Content-Type": "application/json" } });
+    }
     const imageData = stringOrNull(body?.imageData);
     const mediaType = stringOrNull(body?.mediaType) ?? "image/jpeg";
     const pdfText = (stringOrNull(body?.pdfText) ?? "").slice(0, 12000);
