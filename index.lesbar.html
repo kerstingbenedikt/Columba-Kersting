@@ -5179,6 +5179,8 @@ function renderBulkBar(){
       <strong id="bulk-count">${selCount}</strong>&nbsp;ausgewählt
       <button class="btn btn-outline btn-sm" onclick="selectAllFiltered()">Alle <span id="bulk-total-filtered">${S.filtered.length}</span> gefilterten auswählen</button>
       <button class="btn btn-outline btn-sm" onclick="clearBulkSelection()">Auswahl aufheben</button>
+      <button class="btn btn-outline btn-sm" onclick="abSelectSale()" title="Alle Tauben mit Taubentyp „Verkauf“ zur Auswahl hinzufügen">💰 Alle Verkaufstauben</button>
+      <button class="btn btn-sm" onclick="if(S.bulkSelected.size) abOpen([...S.bulkSelected]); else abOpen()" title="Ausgewählte Tauben für Brieftauben-Auktion vorbereiten">🕊 Auktions-Paket</button>
       <span style="margin-left:auto;color:var(--text3);font-size:12px">🧩 Wert für alle ausgewählten Tauben setzen</span>
     </div>
     <div class="bulk-bar-row" style="margin-top:8px">
@@ -5658,7 +5660,7 @@ function sortBy(col){ S.sortCol===col ? S.sortDir*=-1 : (S.sortCol=col,S.sortDir
 const TAB_GROUP = {
   tauben:'tauben', stammbaum:'tauben', paarung:'zucht', nachkommen:'tauben',
   zucht:'zucht', zuchtempf:'zucht', zuchtliste:'zucht', zuchttermine:'zucht', zuchtausw:'zucht',
-  neu:'tauben', scan:'tauben', beurteilung:'tauben', listen:'add',
+  neu:'tauben', scan:'tauben', beurteilung:'tauben', auktion:'tauben', listen:'add',
   import:'add', export:'add', backup:'add', wartung:'add', adressen:'add',
   reisen:'reisen', bestenliste:'reisen', zuechter:'reisen', contest:'reisen'
 };
@@ -6043,6 +6045,7 @@ function render0(){
   else if(S.tab==='stammbaum')  m.innerHTML=S.selectedPed ? renderTaubenSubnav('stammbaum',findById(S.selectedPed))+renderPedigree(S.selectedPed) : (setTimeout(()=>showTab('tauben'),0),'');
   else if(S.tab==='nachkommen') m.innerHTML=S.selectedNach ? renderTaubenSubnav('nachkommen',findById(S.selectedNach))+renderNachkommen(S.selectedNach) : renderTaubenSubnav('nachkommen',null)+renderNachSearch();
   else if(S.tab==='beurteilung') m.innerHTML=S.selectedBeur ? renderTaubenSubnav('beurteilung',findById(S.selectedBeur))+renderBeurteilung(S.selectedBeur) : (setTimeout(()=>showTab('tauben'),0),'');
+  else if(S.tab==='auktion')    m.innerHTML=renderAucBatch();
   else if(S.tab==='listen')     m.innerHTML=renderAddSubnav('listen')+renderListen();
   else if(S.tab==='paarung')    m.innerHTML=renderZuchtSubnav('paarung') + renderPaarung();
   else if(S.tab==='zucht')      m.innerHTML=renderZuchtSubnav('zucht') + renderPlanen();
@@ -6775,7 +6778,7 @@ function renderDetail(p, opts){
     </div>`;
 }
 function aucPlaceholder(id){
-  return '<div class="section-label" style="margin-top:6px">🕊 Auktions-Export</div><div style="background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;font-size:13px;color:var(--text2)">Erzeugt den HTML-Quelltext für die Auktionsseite (brieftauben-auction.de) mit Fotos, Abstammung und Stammbaum-Bild.<div style="margin-top:10px"><button type="button" class="btn" onclick="openAuctionExport(\''+id+'\')">🕊 Auktionsseite erstellen</button></div></div>';
+  return '<div class="section-label" style="margin-top:6px">🕊 Auktions-Export</div><div style="background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;font-size:13px;color:var(--text2)">Erzeugt den HTML-Quelltext für die Auktionsseite (brieftauben-auction.de) mit Fotos, Abstammung und Stammbaum-Bild.<div style="margin-top:10px"><button type="button" class="btn" onclick="openAuctionExport(\''+id+'\')">🕊 Auktionsseite erstellen</button> <button type="button" class="btn btn-outline" onclick="abAdd(\''+id+'\')" title="Taube zum Auktions-Paket hinzufügen und das Paket öffnen">＋ Auktions-Paket</button></div></div>';
 }
 function setDtab(k){
   S.dtab=k;
@@ -21858,7 +21861,9 @@ function aucHtml(p,d,anc){
   ln(d.title).forEach(l=>out.push(P(e(l),'font-size:20px;color:#0070C0')));
   if(d.sale.trim()) out.push(P(`<strong>${e(d.sale.trim())}</strong>`,'font-size:18px;color:#FF0000'));
   out.push(img(p.pigeonid,aucRing(p)));
-  if(d.video.trim()){
+  const sum=ln(d.summary);
+  if(sum.length){ out.push(P('<strong>Abstammung</strong>','font-size:18px')); sum.forEach(l=>out.push(P(e(l),'font-size:16px'))); }
+  if(String(d.video||'').trim()){
     const v=e(d.video.trim());
     out.push(`<p><a href="${v}" target="_blank">${d.icon.trim()?`<img alt="Video" src="${e(d.icon.trim())}" />`:'Video ansehen'}</a></p>`);
   }
@@ -21877,22 +21882,48 @@ function aucHtml(p,d,anc){
   if(d.pickup.trim()) out.push(P(`<strong>${e(d.pickup.trim())}</strong>`,'font-size:18px;color:#FF0000'));
   return out.filter(Boolean).join('\n\n');
 }
-async function openAuctionExport(id){
-  const old=document.getElementById('auc-modal'); if(old) old.remove(); // nie zwei Fenster gleichzeitig (doppelte IDs → alte Werte)
-  const p=findById(id); if(!p) return;
-  const anc=aucAnc(p), e=escH;
-  let d=aucLoad(id);
+// Zusammenfassung der Abstammung aus den Stammdaten (Feld „Info / Notizen“)
+const aucSummarySrc=p=>String((p&&p.info)||'').trim();
+// Eingaben einer Taube laden bzw. mit Vorschlägen anlegen (ohne Oberfläche – auch für das Auktions-Paket)
+async function aucInitData(p,anc){
+  let d=aucLoad(p.pigeonid);
   if(!d){
     const f=findFather(p), m=findMother(p), nm=q=>q?(q.name||String(aucRing(q)).split('-').pop()):'?';
     d=Object.assign({},AUC_DEF,aucLoad('defaults')||{},{atitle:'',title:'',video:'',extra:'',photos:{},desc:{},inc:{},
       sale:(f||m)?`Sie bieten hier auf ${sex_(p)==='F'?'eine Tochter':'einen Sohn'} „${nm(f)} x ${nm(m)}“`:''});
   }
   d=Object.assign({atitle:'',subtitle:AUC_DEF.subtitle,ped:true,pedPhoto:true,pedTravel:true,pedUrl:'',pedSig:'',pedAuto:''},d);
+  if(!d.photos) d.photos={}; if(!d.desc) d.desc={}; if(!d.inc) d.inc={};
   if(String(d.transport||'').includes('Die ausgewiesenen Transportkosten')) d.transport=AUC_DEF.transport;
   if(!d.atitle){ const f=findFather(p), m=findMother(p), nm=q=>q?(q.name||String(aucRing(q)).split('-').pop()):''; d.atitle=[f||m?nm(f)+' x '+nm(m):'',p.color||''].filter(Boolean).join(' ').slice(0,80); }
+  // Zusammenfassung: folgt den Stammdaten, solange sie hier nicht von Hand geändert wurde
+  const src=aucSummarySrc(p);
+  if(d.summary==null || (d.summary===(d.summarySrc||'') && src!==d.summary)){ d.summary=src; d.summarySrc=src; }
   for(const [lab,q] of anc){ const k=q.pigeonid;
     if(d.desc[k]==null) d.desc[k]=await aucPerf(q);
     if(d.inc[k]==null) d.inc[k]=(lab==='Vater'||lab==='Mutter'); }
+  return d;
+}
+// Fotos und Stammbaum-Bild hochladen (nur wenn nötig); say(text) meldet den Fortschritt
+async function aucProcess(p,d,anc,say){
+  say=say||(()=>{});
+  await ensurePhotos([p,...anc.map(a=>a[1])].map(q=>q.pigeonid));
+  for(const q of [p,...anc.map(a=>a[1]).filter(q=>d.inc[q.pigeonid])]){
+    if(!d.photos[q.pigeonid]&&q.photo){ say('Lade Foto hoch: '+aucRing(q)+' …'); d.photos[q.pigeonid]=await aucUpload(q); }
+  }
+  if(d.ped&&!(d.pedUrl&&d.pedUrl!==d.pedAuto)){ // eigene URL im Feld = nicht automatisch ersetzen
+    say('Prüfe Stammbaum …');
+    const built=await aucPedBuild(p.pigeonid,d.pedPhoto,d.pedTravel), sig=aucHash(built.html);
+    if(!d.pedUrl||d.pedSig!==sig){ say('Stammbaum hat sich geändert – erzeuge neues Bild …');
+      d.pedUrl=await aucUploadBlob(await aucPedPng(built),'stammbaum-'+p.pigeonid,'png');
+      d.pedAuto=d.pedUrl; d.pedSig=sig; }
+  }
+}
+async function openAuctionExport(id){
+  const old=document.getElementById('auc-modal'); if(old) old.remove(); // nie zwei Fenster gleichzeitig (doppelte IDs → alte Werte)
+  const p=findById(id); if(!p) return;
+  const anc=aucAnc(p), e=escH;
+  const d=await aucInitData(p,anc);
   AUC={p,anc,d};
   const inp=(k,lab,rows,max)=>`<div class="form-field" style="margin-bottom:8px"><label>${lab}${max?` <span id="auc_cnt_${k}" style="color:var(--text3)">${String(d[k]||'').length}/${max}</span>`:''}</label>${rows?`<textarea id="auc_${k}" rows="${rows}" style="width:100%">${e(d[k])}</textarea>`:`<input id="auc_${k}" value="${e(d[k])}" ${max?`maxlength="${max}" oninput="document.getElementById('auc_cnt_${k}').textContent=this.value.length+'/${max}'"`:''}>`}</div>`;
   const photoRow=(q,k)=>`<input id="auc_ph_${k}" placeholder="Foto-URL (leer = Foto aus Verwaltung wird hochgeladen)" value="${e(d.photos[k]||'')}" style="width:100%;margin-top:4px"><div style="font-size:12px;color:var(--text3)">${q.photo?'📷 Foto in der Verwaltung vorhanden':'Kein Foto hinterlegt'}</div>`;
@@ -21908,6 +21939,9 @@ async function openAuctionExport(id){
     <div class="section-label">Felder der Auktionsseite</div>${inp('atitle','Titel',0,80)}${inp('subtitle','Untertitel',0,80)}
     <div class="section-label">Beschreibung (CKEditor)</div>
     ${inp('title','Überschrift / Besonderheiten (eine Zeile pro Absatz, blau)',3)}${inp('sale','Hauptzeile (rot)')}
+    <div class="section-label" style="display:flex;justify-content:space-between;align-items:center">Zusammenfassung der Abstammung<button type="button" class="btn btn-outline btn-sm" onclick="document.getElementById('auc_summary').value=aucSummarySrc(AUC.p)" title="Text erneut aus den Stammdaten (Info / Notizen) übernehmen">↻ aus Stammdaten</button></div>
+    <textarea id="auc_summary" rows="4" style="width:100%;margin-bottom:4px" placeholder="Wird aus den Stammdaten (Info / Notizen) übernommen">${e(d.summary||'')}</textarea>
+    <div style="font-size:12px;color:var(--text3);margin-bottom:10px">Erscheint unter dem Foto als Abschnitt „Abstammung“. Leer = Abschnitt entfällt.</div>
     <div class="section-label">Verkaufstaube – Foto</div><div style="margin-bottom:10px">${photoRow(p,p.pigeonid)}</div>
     <div class="section-label">Stammbaum (4 Generationen, Familienansicht)</div>
     <div style="margin-bottom:10px"><label><input type="checkbox" id="auc_ped" ${d.ped?'checked':''}> als Bild einfügen</label> &nbsp; <label><input type="checkbox" id="auc_pedPhoto" ${d.pedPhoto?'checked':''}> mit Fotos</label> &nbsp; <label><input type="checkbox" id="auc_pedTravel" ${d.pedTravel?'checked':''}> mit Reisedaten aus den Flügen</label>
@@ -21927,25 +21961,16 @@ async function openAuctionExport(id){
 }
 async function aucGenerate(){
   const {p,anc,d}=AUC, g=i=>document.getElementById(i), msg=g('auc_msg');
-  ['atitle','subtitle','title','sale','video','extra','icon','vacc','nogu','phone','transport','pickup'].forEach(k=>d[k]=g('auc_'+k).value);
+  ['atitle','subtitle','title','sale','summary','video','extra','icon','vacc','nogu','phone','transport','pickup'].forEach(k=>d[k]=g('auc_'+k).value);
+  d.summarySrc=aucSummarySrc(p);
   d.ped=g('auc_ped').checked; d.pedPhoto=g('auc_pedPhoto').checked; d.pedTravel=g('auc_pedTravel').checked; d.pedUrl=g('auc_pedUrl').value.trim();
   [p,...anc.map(a=>a[1])].forEach(q=>{const k=q.pigeonid; d.photos[k]=g('auc_ph_'+k).value.trim();
     if(q!==p){d.desc[k]=g('auc_desc_'+k).value; d.inc[k]=g('auc_inc_'+k).checked;}});
+  const sync=()=>{ [p,...anc.map(a=>a[1])].forEach(q=>{const el=g('auc_ph_'+q.pigeonid); if(el) el.value=d.photos[q.pigeonid]||'';}); g('auc_pedUrl').value=d.pedUrl||''; };
   try{
-    await ensurePhotos([p,...anc.map(a=>a[1])].map(q=>q.pigeonid));
-    for(const q of [p,...anc.map(a=>a[1]).filter(q=>d.inc[q.pigeonid])]){
-      if(!d.photos[q.pigeonid]&&q.photo){ msg.style.color='var(--text3)'; msg.textContent='Lade Foto hoch: '+aucRing(q)+' …';
-        d.photos[q.pigeonid]=await aucUpload(q); g('auc_ph_'+q.pigeonid).value=d.photos[q.pigeonid]; }
-    }
-    if(d.ped&&!(d.pedUrl&&d.pedUrl!==d.pedAuto)){ // eigene URL im Feld = nicht automatisch ersetzen
-      msg.style.color='var(--text3)'; msg.textContent='Prüfe Stammbaum …';
-      const built=await aucPedBuild(p.pigeonid,d.pedPhoto,d.pedTravel), sig=aucHash(built.html);
-      if(!d.pedUrl||d.pedSig!==sig){ msg.textContent='Stammbaum hat sich geändert – erzeuge neues Bild …';
-        d.pedUrl=await aucUploadBlob(await aucPedPng(built),'stammbaum-'+p.pigeonid,'png');
-        d.pedAuto=d.pedUrl; d.pedSig=sig; g('auc_pedUrl').value=d.pedUrl; }
-    }
-    msg.textContent='';
-  }catch(err){ msg.style.color='#e0a050';
+    await aucProcess(p,d,anc,txt=>{ msg.style.color='var(--text3)'; msg.textContent=txt; });
+    sync(); msg.textContent='';
+  }catch(err){ sync(); msg.style.color='#e0a050';
     msg.textContent='Foto-/Stammbaum-Upload nicht möglich (Storage-Bucket „'+AUC_BUCKET+'" einrichten – siehe Hinweis) – HTML wurde ohne dieses Foto erzeugt. Fehler: '+String(err.message||err).slice(0,160); }
   aucSave(p.pigeonid,d); aucSave('defaults',{subtitle:d.subtitle,icon:d.icon,vacc:d.vacc,nogu:d.nogu,phone:d.phone,transport:d.transport,pickup:d.pickup});
   const html=aucHtml(p,d,anc);
@@ -21957,6 +21982,7 @@ function aucClose(){
   const w=document.getElementById('auc-modal'), host=document.getElementById('auc-host'); window.AUC_NODE=null;
   if(w) w.remove();
   if(host) host.innerHTML=aucPlaceholder(host.dataset.pid);
+  if(S.tab==='auktion') render();   // Auktions-Paket: Zeile mit den neuen Eingaben aktualisieren
 }
 function aucCopyId(i){ const t=document.getElementById(i); t.select(); navigator.clipboard?navigator.clipboard.writeText(t.value):document.execCommand('copy'); }
 function aucCopy(){ const t=document.getElementById('auc_out'); t.select();
@@ -21964,6 +21990,105 @@ function aucCopy(){ const t=document.getElementById('auc_out'); t.select();
 function aucDownload(){ const a=document.createElement('a');
   a.href=URL.createObjectURL(new Blob([document.getElementById('auc_out').value],{type:'text/html'}));
   a.download='auktion-'+aucRing(AUC.p)+'.html'; a.click(); }
+
+// ═══════════════════════════════════════════════════════════════
+// Auktions-Paket: mehrere Verkaufstauben auf einmal für Brieftauben-Auktion vorbereiten
+// Aufruf: Taubenliste → Mehrfachauswahl → „🕊 Auktions-Paket“
+// Die Liste der Paket-Tauben wird im Browser gemerkt (localStorage „auc_batch“).
+// ═══════════════════════════════════════════════════════════════
+const AB={ids:(aucLoad('batch')||[]), busy:false, msg:{}, err:{}};
+const abSave=()=>aucSave('batch',AB.ids);
+function abOpen(ids){
+  if(ids&&ids.length){ AB.ids=[...new Set(ids)]; abSave(); }
+  AB.msg={}; AB.err={};
+  showTab('auktion'); window.scrollTo(0,0);
+}
+function abSelectSale(){
+  S.pigeons.filter(p=>!p._virtual&&p.pigeontype==='Verkauf').forEach(p=>S.bulkSelected.add(p.pigeonid));
+  renderTableOnly(); updateBulkSelectionUI();
+}
+function abAdd(id){ if(!AB.ids.includes(id)) AB.ids.push(id); abSave(); abOpen(); }
+function abRemove(id){ AB.ids=AB.ids.filter(x=>x!==id); abSave(); render(); }
+// Stand einer Taube: Eingaben gespeichert? Fotos/Stammbaum hochgeladen?
+function abState(p){
+  const d=aucLoad(p.pigeonid);
+  if(!d) return {d:null,ok:false,txt:'noch nicht erzeugt'};
+  const miss=[];
+  if(p.photo&&!(d.photos||{})[p.pigeonid]) miss.push('Foto');
+  if(d.ped&&!d.pedUrl) miss.push('Stammbaum-Bild');
+  return {d,ok:!miss.length,txt:miss.length?'fehlt: '+miss.join(', '):'fertig'};
+}
+function abHtml(p){ const d=aucLoad(p.pigeonid); return d?aucHtml(p,d,aucAnc(p)):''; }
+function renderAucBatch(){
+  const e=escH, list=AB.ids.map(findById).filter(Boolean);
+  const btn=(lab,on,cls,tit)=>`<button type="button" class="btn ${cls||'btn-outline'} btn-sm" onclick="${on}"${tit?` title="${e(tit)}"`:''}${AB.busy?' disabled':''}>${lab}</button>`;
+  const nm=q=>q?(q.name||String(aucRing(q)).split('-').pop()):'?';
+  const rows=list.map(p=>{
+    const id=p.pigeonid, st=abState(p), d=st.d, f=findFather(p), m=findMother(p);
+    const sum=d?String(d.summary||'').trim():aucSummarySrc(p);
+    const status=AB.err[id]?`<span style="color:#e0a050" title="${e(AB.err[id])}">⚠ Fehler</span>`:AB.msg[id]?`<span style="color:var(--text3)">${e(AB.msg[id])}</span>`:st.ok?'<span style="color:var(--green)">✓ fertig</span>':`<span style="color:var(--text3)">${e(st.txt)}</span>`;
+    return `<tr>
+      <td><span class="ring" style="cursor:pointer" onclick="selectPigeon('${id}')">${e(ring(p))}</span><div style="font-size:12px;color:var(--text3)">${sex_(p)==='F'?'♀':sex_(p)==='M'?'♂':''} ${e(p.color||'')}</div></td>
+      <td>${(f||m)?e(nm(f)+' x '+nm(m)):'—'}</td>
+      <td>${d?e(d.atitle||''):'<span style="color:var(--text3)">wird vorgeschlagen</span>'}</td>
+      <td style="max-width:320px;font-size:12px">${sum?e(sum.length>140?sum.slice(0,140)+' …':sum):'<span style="color:#e0a050">leer – in Stammdaten „Info / Notizen“ ergänzen</span>'}</td>
+      <td style="text-align:center">${p.photo?'📷':'<span style="color:#e0a050" title="Kein Foto in der Verwaltung">—</span>'}</td>
+      <td>${status}</td>
+      <td style="white-space:nowrap">${btn('✏','openAuctionExport(\''+id+'\')','','Einzeln bearbeiten (Titel, Texte, Video-Link, Fotos)')}
+        ${d?btn('📋 Titel','abCopy(\''+id+'\',\'t\')')+btn('📋 Untertitel','abCopy(\''+id+'\',\'s\')')+btn('📋 Quelltext','abCopy(\''+id+'\',\'h\')'):''}
+        ${btn('✕','abRemove(\''+id+'\')','','Aus dem Paket entfernen')}</td>
+    </tr>`;}).join('');
+  const done=list.filter(p=>abState(p).ok).length;
+  return `<div class="card" style="width:100%;box-sizing:border-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px">
+      <div><div class="serif" style="font-size:20px">🕊 Auktions-Paket · Brieftauben-Auktion</div>
+        <div style="font-size:13px;color:var(--text3)">${list.length} Tauben · ${done} fertig <span title="Pro Taube werden Foto und Stammbaum-Bild hochgeladen und der Quelltext für die Beschreibung erzeugt. Titel/Untertitel und Quelltext kopierst du in das Formular „Verkaufen“ (CKEditor → Quelltext). Die Zusammenfassung der Abstammung kommt aus den Stammdaten (Info / Notizen)." style="cursor:help">ⓘ</span></div></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        ${btn('← Taubenliste','showTab(\'tauben\')')}
+        ${list.length?btn('⬇ Paket (.json)','abDownloadJson()','','Alle Daten (Titel, Texte, Bild-Links) als Datei – z. B. für das automatische Anlegen der Entwürfe')+btn('⬇ Übersicht (.html)','abDownloadHtml()'):''}
+        ${list.length?btn(AB.busy?'⏳ Läuft …':'▶ Alle erzeugen','abGenerateAll()','btn','Fotos + Stammbaum hochladen und Quelltext für alle Tauben erzeugen'):''}
+      </div>
+    </div>
+    ${list.length?`<div class="table-wrap" style="width:100%;overflow-x:auto"><table style="width:100%"><thead><tr><th>Taube</th><th>Eltern</th><th>Titel</th><th>Zusammenfassung der Abstammung</th><th>Foto</th><th>Status</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`
+      :'<div style="padding:16px 0;color:var(--text3);font-size:14px">Noch keine Tauben im Paket. In der Taubenliste die Mehrfachauswahl starten, Tauben anhaken (oder „💰 Alle Verkaufstauben“) und auf „🕊 Auktions-Paket“ klicken.</div>'}
+  </div>`;
+}
+async function abGenerateAll(){
+  if(AB.busy) return; AB.busy=true; AB.err={}; render();
+  for(const id of AB.ids){
+    const p=findById(id); if(!p) continue;
+    const anc=aucAnc(p);
+    try{
+      AB.msg[id]='bereite vor …'; render();
+      const d=await aucInitData(p,anc);
+      await aucProcess(p,d,anc,txt=>{ AB.msg[id]=txt; render(); });
+      aucSave(id,d);
+    }catch(err){ AB.err[id]=String((err&&err.message)||err).slice(0,200); }
+    delete AB.msg[id];
+  }
+  AB.busy=false; render();
+}
+function abCopy(id,k){
+  const p=findById(id), d=aucLoad(id); if(!p||!d) return;
+  const txt=k==='t'?d.atitle:k==='s'?d.subtitle:abHtml(p);
+  const ok=()=>{ AB.msg[id]=(k==='t'?'Titel':k==='s'?'Untertitel':'Quelltext')+' kopiert ✓'; render(); setTimeout(()=>{ delete AB.msg[id]; if(S.tab==='auktion') render(); },2000); };
+  if(navigator.clipboard) navigator.clipboard.writeText(txt||'').then(ok).catch(()=>{});
+}
+function abPackage(){
+  return AB.ids.map(findById).filter(Boolean).map(p=>{ const d=aucLoad(p.pigeonid)||{}, anc=aucAnc(p);
+    return {ring:ring(p), ring_short:aucRing(p), gender:sex_(p)||null, color:p.color||null, year:p.date_year||null,
+      title:d.atitle||'', subtitle:d.subtitle||'', summary:d.summary||'', video:d.video||'',
+      photo:(d.photos||{})[p.pigeonid]||'', pedigree_image:d.pedUrl||'',
+      parent_photos:anc.filter(([,q])=>(d.inc||{})[q.pigeonid]&&(d.photos||{})[q.pigeonid]).map(([lab,q])=>({role:lab,ring:aucRing(q),url:d.photos[q.pigeonid]})),
+      description_html:aucLoad(p.pigeonid)?abHtml(p):''}; });
+}
+function abDl(name,txt,type){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([txt],{type})); a.download=name; a.click(); }
+function abDownloadJson(){ abDl('auktions-paket-'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify({created:new Date().toISOString(),platform:'pigeon-auction.de',items:abPackage()},null,2),'application/json'); }
+function abDownloadHtml(){
+  const e=escH, items=abPackage();
+  const body=items.map(x=>`<section style="border-top:3px solid #0070C0;padding:16px 0;margin-top:24px"><h2 style="margin:0">${e(x.ring)}</h2><p><b>Titel:</b> ${e(x.title)}<br><b>Untertitel:</b> ${e(x.subtitle)}</p>${x.description_html||'<p><i>Noch nicht erzeugt.</i></p>'}</section>`).join('');
+  abDl('auktions-paket-'+new Date().toISOString().slice(0,10)+'.html','<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Auktions-Paket</title><style>body{font-family:Arial;max-width:820px;margin:20px auto;padding:0 12px}img{max-width:100%}</style></head><body><h1>Auktions-Paket ('+items.length+' Tauben)</h1>'+body+'</body></html>','text/html');
+}
 
 // ══════════════════════════════════════════════════════════════════════════
 // ── Handbeurteilung (Bewertungsmatrix) · Auswahllisten · Distanztyp ───────
