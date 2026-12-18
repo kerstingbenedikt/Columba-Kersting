@@ -684,7 +684,7 @@ async function handleRings(body: JsonObject): Promise<JsonObject> {
 // HTTP-Handler (alles oberhalb davon ist reine Logik)
 // ---------------------------------------------------------------------------------
 // ==SERVER==
-serve(async (req: Request): Promise<Response> => {
+async function handle(req: Request): Promise<Response> {
   REQ_START = Date.now();
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
 
@@ -745,4 +745,29 @@ serve(async (req: Request): Promise<Response> => {
       headers: { ...CORS, "Content-Type": "application/json" },
     });
   }
+}
+
+// iPhone-Safari bricht Anfragen ab, wenn 60 s lang kein Byte kommt („Load failed“). Das stärkere Modell
+// braucht oft länger → sofort antworten (200) und alle 8 s ein Leerzeichen senden; JSON ignoriert führende Leerzeichen.
+// Fehler stehen dann im Body ({ok:false,error}), der Statuscode ist immer 200.
+serve((req: Request): Response | Promise<Response> => {
+  if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
+  const enc = new TextEncoder();
+  let timer = 0;
+  const stream = new ReadableStream<Uint8Array>({
+    start(controller) {
+      timer = setInterval(() => { try { controller.enqueue(enc.encode(" ")); } catch (_) { /* geschlossen */ } }, 8000);
+      handle(req).then(async (r) => {
+        clearInterval(timer);
+        controller.enqueue(enc.encode(await r.text()));
+        controller.close();
+      }).catch((e) => {
+        clearInterval(timer);
+        controller.enqueue(enc.encode(JSON.stringify({ ok: false, error: String(e) })));
+        controller.close();
+      });
+    },
+    cancel() { clearInterval(timer); },
+  });
+  return new Response(stream, { status: 200, headers: { ...CORS, "Content-Type": "application/json" } });
 });
