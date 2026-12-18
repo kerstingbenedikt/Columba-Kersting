@@ -21,7 +21,9 @@ type JsonObject = Record<string, unknown>;
 const GEMINI_KEY = Deno.env.get("GEMINI_API_KEY") ?? "";
 
 // flash-lite ist für diese Aufgabe zu schwach → flash, bei Auffälligkeiten pro.
-const MODELS = ["gemini-2.5-flash", "gemini-2.5-pro"];
+// Die 2.5er-Modelle sind für neue Nutzer gesperrt (HTTP 404) → neue Modelle.
+// Überschreibbar ohne Code-Änderung über das Supabase-Secret GEMINI_MODELS (kommagetrennt, schwach → stark).
+const MODELS = (Deno.env.get("GEMINI_MODELS") ?? "gemini-3.8-flash,gemini-3.1-pro-preview").split(",").map((m) => m.trim()).filter(Boolean);
 
 // 0 = Proband, 1 = Eltern, … 5 = 32 Vorfahren
 const MAX_GENERATION = 5;
