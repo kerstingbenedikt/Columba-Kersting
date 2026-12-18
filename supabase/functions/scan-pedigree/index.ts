@@ -22,8 +22,8 @@ const GEMINI_KEY = Deno.env.get("GEMINI_API_KEY") ?? "";
 
 // flash-lite ist für diese Aufgabe zu schwach → flash, bei Auffälligkeiten pro.
 // Die 2.5er-Modelle sind für neue Nutzer gesperrt (HTTP 404) → neue Modelle.
-// Überschreibbar ohne Code-Änderung über das Supabase-Secret GEMINI_MODELS (kommagetrennt, schwach → stark).
-const MODELS = (Deno.env.get("GEMINI_MODELS") ?? "gemini-3.8-flash,gemini-3.1-pro-preview").split(",").map((m) => m.trim()).filter(Boolean);
+// Überschreibbar ohne Code-Änderung über das Supabase-Secret GEMINI_MODELS (kommagetrennt, schwach → stark). Pro-Modelle brauchen einen bezahlten Gemini-Tarif (Free Tier: Limit 0).
+const MODELS = (Deno.env.get("GEMINI_MODELS") ?? "gemini-3.8-flash").split(",").map((m) => m.trim()).filter(Boolean);
 
 // 0 = Proband, 1 = Eltern, … 5 = 32 Vorfahren
 const MAX_GENERATION = 5;
@@ -700,7 +700,7 @@ serve(async (req: Request): Promise<Response> => {
     for (let i = 0; i < MODELS.length; i++) {
       const model = MODELS[i];
       const result = await runModel(model, mediaType, imageData, pdfText);
-      if (!result.ok) { lastErr = result.err ?? lastErr; continue; }
+      if (!result.ok) { lastErr = (lastErr ? lastErr + " | " : "") + (result.err ?? ""); continue; }
       const columns = parseColumns(result.parsed);
       const snapNotes = pdfText ? snapRings(columns, pdfText) : [];
       const labelRing = normalizeRing(result.parsed.proband_label_ring);
