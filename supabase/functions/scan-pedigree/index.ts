@@ -24,6 +24,9 @@ const GEMINI_KEY = Deno.env.get("GEMINI_API_KEY") ?? "";
 // Die 2.5er-Modelle sind für neue Nutzer gesperrt (HTTP 404) → neue Modelle.
 // Überschreibbar ohne Code-Änderung über das Supabase-Secret GEMINI_MODELS (kommagetrennt, schwach → stark). Pro-Modelle brauchen einen bezahlten Gemini-Tarif (Free Tier: Limit 0).
 // Ausweichmodelle: nur wenn mit den Hauptmodellen gar kein Ergebnis zustande kam (z.B. 503 „hohe Nachfrage“).
+// Zeitbudget: Edge-Funktionen werden nach ~150 s hart beendet, der Browser sieht dann nur „Load failed“.
+let REQ_START = Date.now();
+const BUDGET_MS = 100_000;
 const FALLBACK = (Deno.env.get("GEMINI_FALLBACK") ?? "gemini-2.5-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean);
 const MODELS = (Deno.env.get("GEMINI_MODELS") ?? "gemini-3.8-flash").split(",").map((m) => m.trim()).filter(Boolean);
 
@@ -545,6 +548,7 @@ ${pdfText}
 async function callGemini(model: string, mediaType: string, imageData: string, pdfText: string, maxOutputTokens = 32768): Promise<Response> {
   return fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_KEY}`, {
     method: "POST",
+    signal: AbortSignal.timeout(75_000),
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       contents: [{ parts: [{ inline_data: { mime_type: mediaType, data: imageData } }, { text: promptWith(pdfText) }] }],
@@ -556,7 +560,10 @@ async function callGemini(model: string, mediaType: string, imageData: string, p
 async function runModel(model: string, mediaType: string, imageData: string, pdfText: string): Promise<{ parsed: JsonObject; ok: boolean; err?: string }> {
   let lastErr = "";
   for (let attempt = 0; attempt < 5; attempt++) {
-    if (attempt > 0) await new Promise((r) => setTimeout(r, 4000 * attempt));
+    if (attempt > 0) {
+      if (Date.now() - REQ_START > BUDGET_MS - 20_000) break;
+      await new Promise((r) => setTimeout(r, 4000 * attempt));
+    }
     let resp: Response;
     try {
       resp = await callGemini(model, mediaType, imageData, pdfText);
@@ -678,6 +685,7 @@ async function handleRings(body: JsonObject): Promise<JsonObject> {
 // ---------------------------------------------------------------------------------
 // ==SERVER==
 serve(async (req: Request): Promise<Response> => {
+  REQ_START = Date.now();
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
 
   try {
@@ -702,6 +710,7 @@ serve(async (req: Request): Promise<Response> => {
     const ALLM = [...MODELS, ...FALLBACK.filter((m) => !MODELS.includes(m))];
     for (let i = 0; i < ALLM.length; i++) {
       if (best && i >= MODELS.length) break;
+      if (Date.now() - REQ_START > BUDGET_MS) { lastErr = (lastErr ? lastErr + " | " : "") + "Zeitbudget aufgebraucht – bitte später erneut versuchen."; break; }
       const model = ALLM[i];
       const result = await runModel(model, mediaType, imageData, pdfText);
       if (!result.ok) { lastErr = (lastErr ? lastErr + " | " : "") + (result.err ?? ""); continue; }
