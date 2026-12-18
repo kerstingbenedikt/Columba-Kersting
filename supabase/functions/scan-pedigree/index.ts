@@ -23,6 +23,8 @@ const GEMINI_KEY = Deno.env.get("GEMINI_API_KEY") ?? "";
 // flash-lite ist für diese Aufgabe zu schwach → flash, bei Auffälligkeiten pro.
 // Die 2.5er-Modelle sind für neue Nutzer gesperrt (HTTP 404) → neue Modelle.
 // Überschreibbar ohne Code-Änderung über das Supabase-Secret GEMINI_MODELS (kommagetrennt, schwach → stark). Pro-Modelle brauchen einen bezahlten Gemini-Tarif (Free Tier: Limit 0).
+// Ausweichmodelle: nur wenn mit den Hauptmodellen gar kein Ergebnis zustande kam (z.B. 503 „hohe Nachfrage“).
+const FALLBACK = (Deno.env.get("GEMINI_FALLBACK") ?? "gemini-2.5-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean);
 const MODELS = (Deno.env.get("GEMINI_MODELS") ?? "gemini-3.8-flash").split(",").map((m) => m.trim()).filter(Boolean);
 
 // 0 = Proband, 1 = Eltern, … 5 = 32 Vorfahren
@@ -553,8 +555,8 @@ async function callGemini(model: string, mediaType: string, imageData: string, p
 
 async function runModel(model: string, mediaType: string, imageData: string, pdfText: string): Promise<{ parsed: JsonObject; ok: boolean; err?: string }> {
   let lastErr = "";
-  for (let attempt = 0; attempt < 3; attempt++) {
-    if (attempt > 0) await new Promise((r) => setTimeout(r, 3000 * attempt));
+  for (let attempt = 0; attempt < 5; attempt++) {
+    if (attempt > 0) await new Promise((r) => setTimeout(r, 4000 * attempt));
     let resp: Response;
     try {
       resp = await callGemini(model, mediaType, imageData, pdfText);
@@ -564,7 +566,7 @@ async function runModel(model: string, mediaType: string, imageData: string, pdf
     }
     if (!resp.ok) {
       lastErr = `${model} HTTP ${resp.status}: ${await resp.text()}`;
-      if (resp.status !== 503 && resp.status !== 429) break;
+      if (![500, 502, 503, 504, 429].includes(resp.status)) break;
       continue;
     }
     let data = await resp.json();
@@ -636,7 +638,7 @@ async function handleRings(body: JsonObject): Promise<JsonObject> {
   const parts: JsonObject[] = images.slice(0, 6).map((im) => ({ inline_data: { mime_type: im.type, data: im.data } }));
   parts.push({ text: prompt });
   let lastErr = "";
-  for (const model of MODELS) {
+  for (const model of [...MODELS, ...FALLBACK.filter((m) => !MODELS.includes(m))]) {
     for (let attempt = 0; attempt < 2; attempt++) {
       if (attempt > 0) await new Promise((r) => setTimeout(r, 2500));
       try {
@@ -697,8 +699,10 @@ serve(async (req: Request): Promise<Response> => {
     let escalated = false;
     let lastErr = "";
 
-    for (let i = 0; i < MODELS.length; i++) {
-      const model = MODELS[i];
+    const ALLM = [...MODELS, ...FALLBACK.filter((m) => !MODELS.includes(m))];
+    for (let i = 0; i < ALLM.length; i++) {
+      if (best && i >= MODELS.length) break;
+      const model = ALLM[i];
       const result = await runModel(model, mediaType, imageData, pdfText);
       if (!result.ok) { lastErr = (lastErr ? lastErr + " | " : "") + (result.err ?? ""); continue; }
       const columns = parseColumns(result.parsed);
