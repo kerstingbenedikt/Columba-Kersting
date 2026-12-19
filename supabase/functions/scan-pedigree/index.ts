@@ -545,41 +545,43 @@ ${pdfText}
 Übernimm Ringnummern, Namen und Zahlen Zeichen für Zeichen aus diesem Text, wenn sie dort vorkommen. Die Struktur (Spalte/Reihenfolge, leere Kästchen) bestimmst du weiterhin anhand des Bildes.`;
 }
 
-async function callGemini(model: string, mediaType: string, imageData: string, pdfText: string, maxOutputTokens = 32768): Promise<Response> {
+async function callGemini(model: string, mediaType: string, imageData: string, pdfText: string, maxOutputTokens = 32768, think = true): Promise<Response> {
   return fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_KEY}`, {
     method: "POST",
-    signal: AbortSignal.timeout(75_000),
+    signal: AbortSignal.timeout(Math.max(8_000, Math.min(60_000, 120_000 - (Date.now() - REQ_START)))),
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       contents: [{ parts: [{ inline_data: { mime_type: mediaType, data: imageData } }, { text: promptWith(pdfText) }] }],
-      generationConfig: { temperature: 0.1, maxOutputTokens, responseMimeType: "application/json", responseSchema: RESPONSE_SCHEMA },
+      generationConfig: { temperature: 0.1, maxOutputTokens, responseMimeType: "application/json", responseSchema: RESPONSE_SCHEMA, ...(think ? { thinkingConfig: { thinkingLevel: "low" } } : {}) },
     }),
   });
 }
 
 async function runModel(model: string, mediaType: string, imageData: string, pdfText: string): Promise<{ parsed: JsonObject; ok: boolean; err?: string }> {
   let lastErr = "";
+  let think = true;
   for (let attempt = 0; attempt < 5; attempt++) {
     if (attempt > 0) {
-      if (Date.now() - REQ_START > BUDGET_MS - 20_000) break;
+      if (Date.now() - REQ_START > 55_000) break;
       await new Promise((r) => setTimeout(r, 4000 * attempt));
     }
     let resp: Response;
     try {
-      resp = await callGemini(model, mediaType, imageData, pdfText);
+      resp = await callGemini(model, mediaType, imageData, pdfText, 32768, think);
     } catch (e) {
       lastErr = `${model}: ${String(e)}`;
       continue;
     }
     if (!resp.ok) {
       lastErr = `${model} HTTP ${resp.status}: ${await resp.text()}`;
+      if (resp.status === 400 && think && /think/i.test(lastErr)) { think = false; continue; } // Modell kennt thinkingLevel nicht → ohne
       if (![500, 502, 503, 504, 429].includes(resp.status)) break;
       continue;
     }
     let data = await resp.json();
     if (data?.candidates?.[0]?.finishReason === "MAX_TOKENS") {
-      const retry = await callGemini(model, mediaType, imageData, pdfText, 60000);
-      if (retry.ok) {
+      const retry = Date.now() - REQ_START < 45_000 ? await callGemini(model, mediaType, imageData, pdfText, 60000, think) : null;
+      if (retry?.ok) {
         const retryData = await retry.json();
         if (retryData?.candidates?.[0]?.finishReason !== "MAX_TOKENS") data = retryData;
       }
