@@ -560,10 +560,10 @@ async function callGemini(model: string, mediaType: string, imageData: string, p
 async function runModel(model: string, mediaType: string, imageData: string, pdfText: string): Promise<{ parsed: JsonObject; ok: boolean; err?: string }> {
   let lastErr = "";
   let think = true;
-  for (let attempt = 0; attempt < 5; attempt++) {
+  for (let attempt = 0; attempt < 3; attempt++) {
     if (attempt > 0) {
       if (Date.now() - REQ_START > 55_000) break;
-      await new Promise((r) => setTimeout(r, 4000 * attempt));
+      await new Promise((r) => setTimeout(r, 1500 * attempt));
     }
     let resp: Response;
     try {
@@ -590,6 +590,25 @@ async function runModel(model: string, mediaType: string, imageData: string, pdf
     return { parsed: parseModelJson(rawText), ok: true };
   }
   return { parsed: {}, ok: false, err: lastErr };
+}
+
+// Zweigleisig: dauert das Hauptmodell länger als HEDGE_MS, startet parallel das Ausweichmodell; wer zuerst ein Ergebnis liefert, gewinnt.
+const HEDGE_MS = 30_000;
+async function runHedged(a: string, b: string | undefined, mediaType: string, imageData: string, pdfText: string): Promise<{ parsed: JsonObject; ok: boolean; err?: string; model: string }> {
+  if (!b || b === a) return { ...(await runModel(a, mediaType, imageData, pdfText)), model: a };
+  let primaryDone = false;
+  const pa = runModel(a, mediaType, imageData, pdfText).then((r) => { primaryDone = true; return { ...r, model: a }; });
+  const pb = new Promise<{ parsed: JsonObject; ok: boolean; err?: string; model: string }>((res) => {
+    setTimeout(() => {
+      if (primaryDone) res({ parsed: {}, ok: false, err: "", model: b });
+      else runModel(b, mediaType, imageData, pdfText).then((r) => res({ ...r, model: b }));
+    }, HEDGE_MS);
+  });
+  return await new Promise((resolve) => {
+    let n = 0;
+    const fin = (r: { parsed: JsonObject; ok: boolean; err?: string; model: string }) => { if (r.ok) return resolve(r); if (++n === 2) resolve(r); };
+    pa.then(fin); pb.then(fin);
+  });
 }
 
 function parseColumns(parsed: JsonObject): Box[][] {
@@ -713,8 +732,10 @@ async function handle(req: Request): Promise<Response> {
     for (let i = 0; i < ALLM.length; i++) {
       if (best && i >= MODELS.length) break;
       if (Date.now() - REQ_START > BUDGET_MS) { lastErr = (lastErr ? lastErr + " | " : "") + "Zeitbudget aufgebraucht – bitte später erneut versuchen."; break; }
-      const model = ALLM[i];
-      const result = await runModel(model, mediaType, imageData, pdfText);
+      const result = i === 0
+        ? await runHedged(ALLM[0], FALLBACK.find((m) => m !== ALLM[0]), mediaType, imageData, pdfText)
+        : { ...(await runModel(ALLM[i], mediaType, imageData, pdfText)), model: ALLM[i] };
+      const model = result.model;
       if (!result.ok) { lastErr = (lastErr ? lastErr + " | " : "") + (result.err ?? ""); continue; }
       const columns = parseColumns(result.parsed);
       const snapNotes = pdfText ? snapRings(columns, pdfText) : [];
