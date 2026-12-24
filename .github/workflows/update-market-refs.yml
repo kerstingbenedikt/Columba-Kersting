@@ -1,0 +1,30 @@
+name: Marktpreise aktualisieren
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # montags, nur Oktober bis Februar (siehe Prüfung unten)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Nur in der Verkaufssaison (Okt-Feb) oder bei manuellem Start
+        id: season
+        run: |
+          m=$(date +%m)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$m" -ge 10 ] || [ "$m" -le 2 ]; then echo "run=1" >> $GITHUB_OUTPUT; fi
+      - uses: actions/setup-node@v4
+        if: steps.season.outputs.run == '1'
+        with: { node-version: 20 }
+      - name: Preise lesen
+        if: steps.season.outputs.run == '1'
+        run: node scripts/update-market-refs.mjs
+      - name: Speichern
+        if: steps.season.outputs.run == '1'
+        run: |
+          git config user.name "market-refresh"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/market_refs_auto.txt
+          git diff --cached --quiet || (git commit -m "Marktpreise aktualisiert" && git push)
