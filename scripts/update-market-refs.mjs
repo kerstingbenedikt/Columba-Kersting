@@ -46,8 +46,25 @@ for (const pg of pages) {
   for (const x of parse(html)) found.set(x.id, x);
   await new Promise((r) => setTimeout(r, 600));
 }
+// Zuchtlinien des Schlags gezielt suchen (Volltextsuche in abgeschlossenen Auktionen), bis zu 6 Seiten je Linie
+const LINES = fs.existsSync("data/zuchtlinien.txt") ? fs.readFileSync("data/zuchtlinien.txt", "utf8").split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#")) : [];
+const general = found.size;
+for (const line of LINES) {
+  let n = 0;
+  for (let pg = 1; pg <= 6; pg++) {
+    const items = parse(await get(`${BASE}/Browse?FullTextQuery=${encodeURIComponent(line)}&StatusFilter=completed_only&ViewStyle=list&page=${pg}`));
+    const before = found.size;
+    for (const x of items) found.set(x.id, x);
+    n += found.size - before;
+    if (items.length < 30) break;
+    await new Promise((r) => setTimeout(r, 600));
+  }
+  console.log("Linie", line, "neu:", n);
+  await new Promise((r) => setTimeout(r, 600));
+}
+console.log("Allgemein gelesen:", general);
 console.log("Neu gelesen:", found.size);
-if (found.size < 100) { console.error("Zu wenige Treffer, Abbruch ohne Änderung."); process.exit(1); }
+if (general < 100) { console.error("Zu wenige Treffer, Abbruch ohne Änderung."); process.exit(1); }
 
 const old = new Map();
 if (fs.existsSync(FILE)) for (const l of fs.readFileSync(FILE, "utf8").split("\n")) {

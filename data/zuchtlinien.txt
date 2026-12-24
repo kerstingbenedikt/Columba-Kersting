@@ -1,0 +1,18 @@
+# Zuchtlinien des Schlags: Für jede Zeile werden abgeschlossene Auktionen gesucht (scripts/update-market-refs.mjs).
+Püttmann
+Kallen
+Leideman
+Kittel
+van den Bulck
+Hero
+Maxima
+Romi
+Goed Grijs
+Anton
+Kronprinz
+Remco
+Crimson
+Di Caprio
+Hilleke
+Neuhaus
+Olympic
