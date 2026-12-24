@@ -17,3 +17,6 @@ jobs:
       - run: supabase functions deploy pigeon-research --project-ref vwdqqdmtjztduzqrdbpc --yes
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      - run: supabase functions deploy market-refresh --project-ref vwdqqdmtjztduzqrdbpc --yes
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
