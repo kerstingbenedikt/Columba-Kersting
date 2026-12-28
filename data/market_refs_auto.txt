@@ -1,0 +1,1127 @@
+# Automatisch erzeugt (scripts/update-market-refs.mjs), Stand 2026-12-28. Format: Preis|Titel|Inserat-ID|zuerst gesehen
+1650|3. As.-Taube und 86. Finale FCI 500km IT 26-174299 Fast Pigeons & Erwin Laro|75104382|2026-12-28
+1650|Original Gebr. A&B. Leideman fliegt selbst 12 Preise mit 1.KK + 13 Preise|76906986|2026-12-28
+1602|Highlight !!!! 24-880 W Mutter Olympic Flash 2. nat. Olympiataube Kat. F|75611752|2026-12-28
+1550|Tochter Panamera Finn B690|74006402|2026-12-28
+1450|Highlight!!! 24-876 V Vater Olympic Flash|75675841|2026-12-28
+1400|Original Gebr. A&B. Leideman fliegt selbst jährig 11 Preise mit 711,43 Aspkt.|76907879|2026-12-28
+1350|132. Super Derby 605km DV 09623-26-1939 SG Fuchs + Wolf|74583337|2026-12-28
+1250|Original Gebr. A&B. Leideman aus Advisor x Schwester Gustavo|76909620|2026-12-28
+1175|NL989 W Orig. Gebr. Leideman direkte Tochter Connor! 1. Reg. As-Vogel|74572084|2026-12-28
+1110|1. Finale FCI 500km DV 09580-26-136 Trepte, Arndt und Marcus A|74970558|2026-12-28
+1050|NL125 V Orig. Eijerkamp direkt aus Sohn Luka Modric x To. Morgiana W. de Bruijn!|74720013|2026-12-28
+1050|Tochter Junior 2. Nat. Ass Sprint KBDB 2018 und Black Loner inkl. DNA-Zertifikat|73758467|2026-12-28
+1050|Pos.1( 203 W )Eine Schwester der besten Taube im Reg.401. Tochter ,,Pei yun 999|77095990|2026-12-28
+1050|BE-22-2130187 W Tochter New Nationaal 1|77510483|2026-12-28
+1050|Original Gebr. A&B. Leideman aus Grizzle Art (Sohn Ace 820 x Goed Grijs)|76908775|2026-12-28
+1000|Original Gebr. A&B. Leideman fliegt selbst jährig 11 Preise mit 813,56 Aspkt.|76908236|2026-12-28
+1000|1. AS-Taube und 106. Finale 06723-26-6171 Dieter Siebert + Yue Chen|74490659|2026-12-28
+980|NL-23-9100384 W Tochter Olympic Euro x Queen Hurrican|77511402|2026-12-28
+901|❗HIGHLIGHT: Aus Bruder Goed Grijs x Enkelin El Zarka  Eltern original Leideman❗|73565609|2026-12-28
+900|Highlight Kind Supervererber 2657 Di Caprio|77289516|2026-12-28
+881|52 W direkt aus Sohn x Tochter As Vogel 593 von Wolfgang Röper!|74571886|2026-12-28
+850|55. Finale FCI 500km DV 01367-26-1809 Thorsten Blank|75100168|2026-12-28
+825|NL169 W Orig. Eijerkamp direkt aus Sohn Luka Modric x To. Olga W. De brujin!|74721834|2026-12-28
+800|Double Enkel El-Zarka. x El-Zarka 8778-25-36 V|74358064|2026-12-28
+775|Tochter Schoon Madammeke 1. Olympiataube inkl. DNA-Zertifikat|73758698|2026-12-28
+775|NL573 W Orig. Eijerkamp direkt aus Sohn Bor x Tochter Crack 19!|74720377|2026-12-28
+760|3. Finale FCI 500km DV 01854-26-886 Team Steinis|75017876|2026-12-28
+725|79. Finale 550km 08897-26-3248 SG Steffl|74239373|2026-12-28
+725|10.As.-Taube u.195.Finale DV 01367-26-1818 Thorsten Blank & Christian Schröter|74490766|2026-12-28
+716|2006W 1. RV, 1. TG (3RVen) und 2. RegV Beste Jgtb. 6/6Pr. 562 AsPkt u.a. 2.,4.|74933684|2026-12-28
+676|232 W Orig. Hillenbrand&Kaiser direkte aus Superpaar NL832 x Stammweibchen 260!!|74572444|2026-12-28
+650|7. As.-Taube und 97. Finale FCI 500km DV 01367-26-1363 Thorsten Blank|75640079|2026-12-28
+625|Org. BE24-4196712 Sam Bostoen / Tom van Gaver mit DNA|77001423|2026-12-28
+625|26 2077 W Highlight!!! Olympic Flash x Olympic Berta|77554888|2026-12-28
+625|31. FCI Finale 505Km DV-09623-26-1948 SG Fuchs + Wolf|73724961|2026-12-28
+625|2. Finale FCI 500km DV 06325-26-302 Palitu Victor|75017581|2026-12-28
+625|Gebr. Leideman via Peter Rager mit DNA|74772342|2026-12-28
+575|70. Finale FCI 500km NL-26-8583049 Visser Meijboom|75554891|2026-12-28
+550|NL318 W Orig. Eijerkamp direkt aus Sohn Vetblauwe Jackpot x To. Barend j|74720195|2026-12-28
+525.01|Original Gebr. Leideman|76358310|2026-12-28
+525|155. Finale FCI 500km DV 06723-26-6005 Dieter Siebert|75788732|2026-12-28
+525|51e Final 670 km - 2e ACE Pigeon - UA-26-2030829 - Team Tkalich Iurii|74103137|2026-12-28
+510|8310 V Orig. Hillenbrand & Kaiser direkt aus Stammpaar 911 x 260!!!|74573079|2026-12-28
+500|Enkel von  Famous Pitbull  und Direkt Sohn von Ugly White|77369033|2026-12-28
+500|Highlight Kind Supervererber 220 Roeper/Hilleke|77289356|2026-12-28
+500|Enkel  El-Zarka x Tota &  Der Stille x Leide Heinz Hilleke|77650770|2026-12-28
+473|04391-26-1106- Doppelenkel B 2657 So. Di Caprio mit 47 x 1. Konkurs - TOP TOP|78019973|2026-12-28
+470|Orig. Fröhlingsdorf 609 W Direkte Tochter Josef x Feuerauge 185|74530877|2026-12-28
+454|04391-26-368 - Doppelenkel Di Caprio 2657|78016532|2026-12-28
+450|Tochter Uncle Goed Grijs x Sohn Grizzle Jet|76937601|2026-12-28
+450|B-607 W Orig. PIPA-Elite-Center direkte Tochter GOLDEN BOXSTER! Mit DNA!|74572330|2026-12-28
+440|2. As.-Taube und 66. Finale FCI 500km DV 04398-26-700 Team High Five|75103658|2026-12-28
+420|141. Finale FCI 500km DV 0849-26-20 Karl-Heinz Koch|75652926|2026-12-28
+410|Tocher von Westfalens Nr.1 Heinz Hilleke|77260830|2026-12-28
+410|3. As-Taube u. 178. Finale 550Km UKR 26-2223020 Team Rybiak 2|74617007|2026-12-28
+410|73. Finale 550km 04398-26-495 Team High Five|74236128|2026-12-28
+405|VICTORY - 1.RegV vs.3.556 Tb - 3.vs.7.653|73706809|2026-12-28
+400|28e Final 670 km - 3e ACE Pigeon - RO-26-0994715 - Team Tamas Catalin|74106406|2026-12-28
+395|141. Super Derby 605km PL-0231-26-10551 Maziarz Racing Team|74584024|2026-12-28
+385|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|76158564|2026-12-28
+380|B774 Orig. Gebr. Herbots Halbbruder 1. Nat. Argenton 11281 Tauben!|74572757|2026-12-28
+375|145. Super Derby 605km NL-26-8575767 Visser - Meijboom|74585522|2026-12-28
+370|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLAND!!!|74843127|2026-12-28
+370|Cousin1.As-Weibchen auf Verbandsebene 2025. 1.As-2As Weibchen Verbansdebene 2026|77737930|2026-12-28
+365.55|V Video 25 1170 2 Vollschwestern fliegen 2026: 14/14+13/14 2025: 11/14+14/14 TOP|73585264|2026-12-28
+361|79. Finale FCI 500km MD 26-22204 Nusrat Aliev|75636895|2026-12-28
+360|160. Finale FCI 500Km CH 26-8819 ZG Helios|75799528|2026-12-28
+360|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLAND!!!|74847006|2026-12-28
+360|Sohn Rico x Tochter Rico 1114|75388960|2026-12-28
+335|545 V Orig. Hillenbrand&Kaiser direkt aus Superzuchtvogel NL540 x Super 40!!|74572559|2026-12-28
+335|678 V Orig. Hillenbrand&Kaiser direkt aus Superzuchtvogel NL540 x Super 40!!|74572658|2026-12-28
+330|11. As-Taube u. 199. Finale 550Km UKR-26-2895029 SG Pim-Bim Express|74617700|2026-12-28
+325|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|75632416|2026-12-28
+320|Orig. Fröhlingsdorf 186 W direkt aus As-Vogel 1441!|74532937|2026-12-28
+320|103. Super Derby 605km PL-0281-26-18019 Klusinski & Chmielewski|74575365|2026-12-28
+311|B654 Orig. Gebr. Herbots Sohn Super Geof x Tochter New Nationaal 1 !!|74572857|2026-12-28
+310|183. Finale 550km DV 01367-26-1857 Thorsten Blank|74484356|2026-12-28
+310|Tochter Uncle Goed Grijs x Sohn Grizzle Jet|76937971|2026-12-28
+301.01|K.16: Highlight!!! To. Superpaar Pole Position x Diva 221 Traumweibchen!!!|75309506|2026-12-28
+300|Enkel  Pei Jun x Frida Leidemann pur. ZG Hillenbrand/Kaiser|77650964|2026-12-28
+300|Pos.9 Dv 0866 26 231 W Schwester 1. FINAL CORABIA SOMMER 430 KM !|74311331|2026-12-28
+300|265 blau Enkel Artur / Tilla, Sohn Crack19 / Raisa Leidemann über Dirk de Beer|74575701|2026-12-28
+295|Pos.23 Dv 04320 23 178 V Doppel Enk. Hurrican 51|74504647|2026-12-28
+285|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|75627057|2026-12-28
+283|1110 ROMARIO 885 x Tochter 199 Inzucht Romario|77084038|2026-12-28
+260|5. As-Taube u. 134. Finale 550Km UKR 26-3112004 Oleksandr Novoselskyi|74617870|2026-12-28
+250|127. Finale FCI 500km NL 26-8371258 Team Lonsain-vd Haar|75644949|2026-12-28
+250|128. Super Derby 605km PL-074-26-6006 Arkadiusz Dysarz|74582122|2026-12-28
+216|V 04750 25 1197 aus direkten Sohn de Gus + Olympic Blue orig. de Beer !!!|73689196|2026-12-28
+215|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|76172066|2026-12-28
+210|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|76157503|2026-12-28
+205|W Video 26 942 aus Sohn de Gus und Enkelin de Gus feinstes de Beer Blut !!!|73678063|2026-12-28
+205|7. As-Taube u. 145. Finale 550Km CZ 032-26-831 Sulyma & Konopik|74617344|2026-12-28
+205|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLAND!!!|74863477|2026-12-28
+195|130. Super Derby 605km NL-26-8154292 Dr. De Weerd Pigeons|74582582|2026-12-28
+190|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|75627397|2026-12-28
+176|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|75628536|2026-12-28
+175|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|76156215|2026-12-28
+175|9.As.-Taube u.116.Finale NL 26-8469334 Tichelaar-Averesch|74490864|2026-12-28
+175|135. Super Derby 605km DV 01777-26-457 ZG Helios|74583933|2026-12-28
+165|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|74978445|2026-12-28
+165|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|76160569|2026-12-28
+161|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLAND!!!|74848444|2026-12-28
+160|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|74979227|2026-12-28
+160|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|76752624|2026-12-28
+155|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|75633400|2026-12-28
+150|Original SG Krumtünger Vogel ( Fliegt 35 Preise)|75469062|2026-12-28
+150|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLAND!!!|74863925|2026-12-28
+150|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLAND!!!|74864778|2026-12-28
+150|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|76759202|2026-12-28
+145|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|75628182|2026-12-28
+133|Orig. Fröhlingsdorf 112 V direkt aus Feuerauge 185!|74533570|2026-12-28
+130|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLAND!!!|74826257|2026-12-28
+130|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|76757519|2026-12-28
+120|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|78131181|2026-12-28
+110|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|75628880|2026-12-28
+110|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|76764620|2026-12-28
+105|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|78130478|2026-12-28
+105|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|78133882|2026-12-28
+105|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|75627737|2026-12-28
+105|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|75735408|2026-12-28
+105|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLAND!!!|74843781|2026-12-28
+105|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|78152558|2026-12-28
+100|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLANDS!!!|78155506|2026-12-28
+100|EINER DER BESTEN ALLROUND ZUCHTVÖGEL DEUTSCHLAND!!!|74878019|2026-12-28
+75|26-107 514 x 207W Sohn Drömlingsfighter|73982188|2026-12-28
+9105|450: Aus Sohn Olympic Wolfgang / Goed Grijs x Tochter Wonder v. Goed Grijs PIPA|78010287|2026-12-28
+7101|410: Aus Sohn Olympic Wolfgang / Goed Grijs x Tochter Wonder v. Goed Grijs PIPA|77913460|2026-12-28
+6700|Platz 1. Ostwestfalenderby (3. AS-Taube)|74116537|2026-12-28
+4500|460: Aus Sohn Olympic Wolfgang / Goed Grijs x Tochter Crack 19 / Jasmin Leideman|78029664|2026-12-28
+4401|22-769 W Zuchtass!! Sohn Goed Grijs x Enkelin Goed Grijs orig. Rager|76217035|2026-12-28
+4100|Pos.5 8793 V DIREKT aus MY MURPHY!!|77236949|2026-12-28
+4100|1362 V - Sohn Murphy´s Law x Tochter Secreteriat - Willem de Bruijn|73700102|2026-12-28
+4001|429: Aus Sohn Olympic Wolfgang / Goed Grijs x Tochter Crack 19 / Jasmin Leideman|77951442|2026-12-28
+4000|430: Aus Sohn Olympic Wolfgang / Goed Grijs x Tochter Crack 19 / Jasmin Leideman|77951643|2026-12-28
+4000|402: Aus Sohn Olympic Wolfgang / Goed Grijs x Tochter Crack 19 / Jasmin Leideman|77899221|2026-12-28
+4000|409: Aus Sohn Olympic Wolfgang / Goed Grijs x Tochter Wonder v. Goed Grijs PIPA|77913338|2026-12-28
+4000|Pos.1 3083 V HIGHLIGHT! Sohn BEOCCA 1. Final Algarve 2022 505 km|74912319|2026-12-28
+3600|03294-22-819 V-Orig.Rager aus dem NL909 Sohn Goed Grijs x Olymp.Wolfgang|73671696|2026-12-28
+3300|LITTLE RICO'S HURRICAN DV 4117-25-1975 V, Sohn LITTLE RICO ! orig. Team Kallen|74747679|2026-12-28
+3300|HIGHLIGHT!!! Gutschein 5 aktivierte Tauben OLR AFRIKAPRO|75524491|2026-12-28
+3200|Pos.29 3965 W Tochter BEOCCA 1. Finale Golden Race Algarve 505 km|74924800|2026-12-28
+3200|457: Aus Sohn Cobalt / Ady An x Tochter Arturo / Tila Gebr. Leideman|78029453|2026-12-28
+3102|B-22-1217 V Wonder Rico – So. Olympic Rico- Kinder 1.,1.,2.,2.,2., orig. Herbots|76211189|2026-12-28
+3100|458: Aus Sohn Cobalt / Ady An x Tochter Arturo / Tila Gebr. Leideman|78029562|2026-12-28
+3100|407: Aus Sohn Cobalt / Ady An x Tochter Olympic Wolfgang / Claire Gebr. Leideman|77912998|2026-12-28
+2950|1232W: HIGHLIGHT, Vollschwester 900, 2.AS-Weibchen BRD 2026, 3 RegV Siege!|76115741|2026-12-28
+2900|Pos.29 3967 W DIREKT aus MY MURPHY!!|77296697|2026-12-28
+2800|Pos.3 3262 V Vollbruder BEOCCA 1. Finale Golden Race Algarve 505 km|74914203|2026-12-28
+2750|1203V: aus 9.AS-Vogel BRD x Vollschwester OLYMPIC CLEO|75946743|2026-12-28
+2750|138 W Sohn Geeloger x Enkelin Murphy Law W.d.Bruijn|77587843|2026-12-28
+2700|411: Halbbr. JAMIE - 1. Olympiadetaube FOND 2024 x To. Dark Ace / Finn´s Tetske|77914943|2026-12-28
+2601|24-1000 V Sohn Crimson x 1279 & Vollbruder 1402 1. As-Weibchen BRD orig. Neuhaus|76197093|2026-12-28
+2600|NL-23-2261 V Sohn Antar x Claire orig Leideman Tochter fliegt 2 x RegV Sieg 2026|76202848|2026-12-28
+2550|NL 23 9441611 V, orig. Team v.d. Pasch, Bruder Big Ben x Tochter Leanne 104|75427132|2026-12-28
+2460|Pos.16 GB634 V TOP! Enkel MURPHY´s LAW Willem de Bruijn!!|77242529|2026-12-28
+2450|22-735 W Schwester Asvogel Dampfhammer 77 orig. HBS|76197291|2026-12-28
+2350|23-3111 W PRINCESS RICO mit 2 x 1. RegV vs. 2.942 Tb. &2.446 Tb. 3.,3.,3.,6.,|76203179|2026-12-28
+2300|419: Aus Sohn Cobalt / Ady An x Tochter Arturo / Tila Gebr. Leideman|77921853|2026-12-28
+2250|1221W: HIGHLIGHT! direktes Kind CRIMSON x 5.AS-Weibchen Rheinland|76102538|2026-12-28
+2250|1222W: HIGHLIGHT! direktes Kind CRIMSON x 5.AS-Weibchen Rheinland|76103686|2026-12-28
+2250|POS. 5 Gebr. Herbots direkt aus Vollbruder x Tochter OLYMPIC RICO!!!|75358190|2026-12-28
+2150|NL-23-8585 V Sohn Walt x Raissa orig. Leideman - Bruder Felix 1. NPO 2.968 Tb.|76214372|2026-12-28
+2150|04391-26-743 - aus Org. Roeper So. B 6241 x To. Olympiade 593|78016750|2026-12-28
+2150|1. Enkel Murphy’s Law – Enkel Secretariat, 1. nat. As-Jungtaube WHZB 2019|78066069|2026-12-28
+2150|Prange Tochter 1037x1077 Vollschwester 515|73420593|2026-12-28
+2000|STAMMVOGEL 317 – SUPERVERERBER KING×QUEEN – Vater 6 x 1. Konk. – Großv. 8. & 24.|77416695|2026-12-28
+2000|Prange Sohn 1037x1077 somit Vollbruder 515|73420801|2026-12-28
+2000|Bruder White Man|73419549|2026-12-28
+1990|18. FCI Finale 505Km NL-26-8153263 Dr. De Weerd Pigeons|73721019|2026-12-28
+1950|1191V: direkt aus KLEINER DIRK, 1.bester Vogel RV bei Wolfgang Roeper|75394870|2026-12-28
+1870|1207W: Highlight, direkt aus MISS BEAUTIFUL, 1.AS-Weibchen BRD 2022|76007542|2026-12-28
+1851|NL-25-1096570 W Enkel Olympiade 003 x To. Olympic Leo Orig. Eijerkamp|76743123|2026-12-28
+1850|1231W: HIGHLIGHT, Vollschwester 900, 2.AS-Weibchen BRD 2026, 3 RegV Siege!|76115387|2026-12-28
+1850|420: Aus Sohn Cobalt / Ady An x Tochter Arturo / Tila Gebr. Leideman|77921878|2026-12-28
+1850|01699-22-302 W - Tochter Leide Original Neuhaus & Sohn|73673116|2026-12-28
+1800|Pos. 30 747 V Direkt aus Stammpaar 911 x 260! Besser geht es nicht! TOP!|73508869|2026-12-28
+1800|1. Konkurs Hector, Bernd 04843-26-92 128. As-Taube mit 4/4 Preise|73862976|2026-12-28
+1800|18 neuwertige Hermes Zuchtzellen mit Kotband|75309592|2026-12-28
+1800|18 neuwertige Hermeszellen 64 cm mit Kotband|74052019|2026-12-28
+1800|1554, V. - Bruder zu 01181-24-947: 2x1e u. 6. As-Vogel BRD - Das Highlight!|77222013|2026-12-28
+1755|Sohn 520|76806416|2026-12-28
+1750|Pos.23 3886 V HIGHLIGHT! Direkt aus SEMI SLIVEN x Wonder of Sliven|74924048|2026-12-28
+1750|W.A.de Bruijn Enkel Murphys Law/Olympic Schanulleke|75142736|2026-12-28
+1730|20-9117 W Tochter 1040 & Mutter der Reiseasse 3111 & 3110 - Top Zuchtweibchen|76211620|2026-12-28
+1710|1553, V. - Stammvogel Geeloger x NL 25/624, Tochter 2e Nat. Asduif - Highlight!|77231780|2026-12-28
+1701|23-613 V Uncle Goed Grijs x Speedy Grizzle orig. HBS - Sohn 4004 = 12/12 in 2026|76225626|2026-12-28
+1701|Geraldy Taubenanhänger|74439880|2026-12-28
+1700|Pos.26 3642 W Doppelenkelin Ealswith x Beocca|74924618|2026-12-28
+1700|9 DV-07971-53 SG Hofmann 27. Konkurs Finale 435 km / 6. As Taube Average|76321081|2026-12-28
+1668|22. FCI Finale 505Km PL-0231-26-10661 Maziarz Racing Team|73722957|2026-12-28
+1650.01|Benefizauktion: 02098-26-846, Original Günter Prange|74917238|2026-12-28
+1650|Pos. 23 771 W Direkt aus Stammvogel 911 x eigene Vollschwester! HIGHLIGHT!|73585293|2026-12-28
+1650|Pos.34 3668 V Doppelenkelin Ealswith x Beocca|74924916|2026-12-28
+1650|@ 101 - 625, Vater Mega-Vererber 447 x 85, Tochter Mega-Vererber 447|73918377|2026-12-28
+1650|1230W: direkt aus 4.AS-Weibchen BRD + 1.AS-Weibchen im RegV|76114441|2026-12-28
+1650|1238W: aus Sohn LEIDE x Vollschwester MISS BEAUTIFUL, 1.AS-Weibchen BRD 22|76120426|2026-12-28
+1650|22-759 V Sohn Goed Grijs x To. Arturo Tila orig. Peter Rager|76200065|2026-12-28
+1650|456: Sohn Eye of Finn / Jamie x Schwester TETSKE + NEW TETSKE Tom Van Gaver|78029346|2026-12-28
+1601|NL-23-2282 V Grizzle Bert Sohn Favorito orig. Leideman –Kinder tolle Spitze 2026|76229862|2026-12-28
+1600|1236W: aus OLYMPIC CLEO, 7. AS-Weibchen BRD + Olympiataube Maastricht 2024|76119252|2026-12-28
+1600|01699-22-301 W - Tochter Leide Original Neuhaus & Sohn|73672782|2026-12-28
+1557|12 DV01769-26- 320 W Sohn Blizzard King Kittel x Tochter Blizzard KK|75314603|2026-12-28
+1555|04391-26-1126- So. Blizzard KING Kittel x To. RICO - Spitze pur!|78020306|2026-12-28
+1553|04391-25-159 V Sohn Uranus x Olga x Enkelin Murphys Law Orig. Heinz Hilleke|76736244|2026-12-28
+1551|04391-26-874 - aus Org. Roeper So. B 6241 x To. Olympiade 593 - BASIS Roeper !|78016955|2026-12-28
+1551|Rarität Vollschwester Olympiade 515|76100444|2026-12-28
+1551|6. Konkurs Team Sancho & Pancho 08515-26-602 16.As-Taube mit 4/4 Preise; 6. & 57|73863929|2026-12-28
+1550|6.) 05060-25-659 W. Achtung !! Vater kostenlos hierzu !!! Highlight !!!|73693392|2026-12-28
+1550|Pos.18 3641 V OLR TOPPER! Doppelenkel BEOCCA!|74923711|2026-12-28
+1550|2. Super Derby 650km PL-074-26- 6100 Arkadiusz Dysarz 39 As-Taube|74079359|2026-12-28
+1550|04391-24-109 V Sohn Uranus W.de Bruijn x Schwester Secretariat W.de Bruijn|75780764|2026-12-28
+1550|23-3146 W Queen Münsterland – 1. National vs. 5.185 Tb. 508 km|76225439|2026-12-28
+1550|Oryg: C. & G.Koopman NL-19-1244528 V. mit DNA.TOP!!!|76280033|2026-12-28
+1550|1545, V. - 947, 2x1e, 6. As-Vogel BRD x 250, Tochter 252, 9x1e - TOP!|77233030|2026-12-28
+1550|Pos.8 6134 W HIGHLIGHT! POCAHONTAS! 3 x 1. Konk. Mutter Top-Fliegerin AFRIKAPRO|77238421|2026-12-28
+1550|436: Sohn Eye of Finn / Jamie x Schwester TETSKE + NEW TETSKE Tom Van Gaver|77990387|2026-12-28
+1545|Geraldy PKW Anhänger|75958219|2026-12-28
+1500.01|23-3110 W Queen RICO RegV Beste ´24 u.a. 2./3.480 Tb., 2./2.823 Tb., 2./3.386|76230101|2026-12-28
+1500|1235W: aus OLYMPIC CLEO, 7. AS-Weibchen BRD + Olympiataube Maastricht 2024|76118789|2026-12-28
+1500|12. FCI Finale 505Km CZ-031-26-880 Josef Bastl|73719821|2026-12-28
+1500|03: 605: HIGHLIGHT Direkt aus ROMI: Sohn 2 RV-Beste x ROMI Goed Grijs|74027490|2026-12-28
+1500|04: 606 W: HIGHLIGHT Direkt aus ROMI: Sohn 2 RV-Beste x ROMI Goed Grijs|74033983|2026-12-28
+1500|04117-25-1771 Schwester National Queen 1. As-W BRD 2025 Orig Team Kallen Mit DNA|75335706|2026-12-28
+1500|3)02543-26-1629 Manfred Tulodetzki|77540475|2026-12-28
+1500|Pos.1 440 V Sohn KAISER FRANZ-JOSEF 1. As-Vogel BRD 2024|77153812|2026-12-28
+1451|Pos.12 3672 W Doppel-Enkelin MY MURPHY! 100% W.A. De Bruijn!|74923384|2026-12-28
+1450|19-1040 W Olympic Antonia 1. vs. 11.903 Tb. - Tochter 2 x 1. RegV ´26+1 Jung|76196614|2026-12-28
+1450|23-3139 W Schöne Kittel super Reise & Zuchtweibchen– Spitzenpreise pur -|76228617|2026-12-28
+1450|6. BE26-6187467 Tochter OLR JAKE (1° SemiFinale Golden Algarve Team Kallen)|76629891|2026-12-28
+1401|Pos.30 3888 V Doppelenkel BLIZZARD KING KITTEL!|77296882|2026-12-28
+1400|1541, W. - 3522, 3x1e u. 8. As-Vogel BRD x 3640, Geeloger x Wels-Täubin|77232250|2026-12-28
+1400|918 W - Sohn Murphy´s Law x Tochter Morgiana - Willem de Bruijn|73689094|2026-12-28
+1380|5. FCI Finale 505Km PL-0231-26-10729 Maziarz Racing Team|73717679|2026-12-28
+1352|Spendentaube 03582-26-2350 (Tochter Miss Arroganza) von Thomas Laurs|77109686|2026-12-28
+1350|DV 09024-26-388 W Hellena aus Hattrick x Hermine|73470678|2026-12-28
+1350|1047 W - Sohn Jacob x Tochter Murphy´s Law - Willem de Bruijn|73700286|2026-12-28
+1350|Pos.24 3648 V Bruder x Schwester BEOCCA 1. Konk. Finale Algarve 22|74924067|2026-12-28
+1350|Pos.33 3650 W Bruder x Schwester BEOCCA! Halbschw. 2. Finale Moledo Premium!|74924889|2026-12-28
+1350|Pos.25 Orig. SG Steffl - To.Gigantenpaar, Algarve Giant × Königin der Ostsee|78154516|2026-12-28
+1305|@ Gutschein 2027 - Br. Blizzard x Tochter Blizzard - Fr.-J. Irmer, Nottuln|77735396|2026-12-28
+1300|6 DV-05844-18 Heinloth + Birtalau 23. Konkurs Finale 435 km / 6. Semi-Finale 303|76313251|2026-12-28
+1300|439: Sohn Ace 820 / Sia - 3 x 1. Konkurs x Tochter Jahan / Frida Leideman|77990454|2026-12-28
+1300|DV 09024-26-355 V Haaland aus Hattrick x Hermine|73475515|2026-12-28
+1255|422: Aus Sohn CRACK 19 / JET x Tochter Ace 820 / SIA Gebr. Leideman|77923731|2026-12-28
+1250|970 V Highlight 5 Kinder fliegen 1. Konkurse Tochter fliegt jährig 12/12 Preise|77954781|2026-12-28
+1250|1234 V Highlight Direkter Sohn Wonderboy´s Enoog|77956148|2026-12-28
+1250|404: Aus Sohn CRACK 19 / JET x Tochter Ace 820 / SIA Gebr. Leideman|77900315|2026-12-28
+1250|9)02543-26-1650 Manfred Tulodetzki|77542227|2026-12-28
+1250|26 2032 W Ausnahmevererber 262x3161 Schlechtriem (The Great OnexTo. Blue King I)|77549812|2026-12-28
+1250|Pos. 27 851 W Direkt aus Stammvogel 911 x Eigene Tochter mit 13/12 Preise TOP!!!|73632692|2026-12-28
+1250|Kassel Halle 12/13 Stand 201 Medikamentenfreie Brieftaubenhaltung!!!!|73179648|2026-12-28
+1250|DV 05927-18-1221 TOCHTER MESSI / DNA|74927540|2026-12-28
+1250|W.A.de Bruijn aus Sohn Jacob x Tochter Murphys Law|75148950|2026-12-28
+1250|Pos.4 3284 W Br. BEOCCA x Eijerkamp/Leidemann / Schw. Top-Flieger !|74914266|2026-12-28
+1250|1229W: direkt aus 4.AS-Weibchen BRD + 1.AS-Weibchen im RegV|76113650|2026-12-28
+1220|451: Sohn Olympic Rico / Ella - 1. Nat. As-Taube KBDB x Schwester Olympic Rico|78010389|2026-12-28
+1211|NL 22 8257509 V Sohn Olympic Bonnie, Peter Janßen. Vater fliegt 1. vs. 16.212 Tb|75648044|2026-12-28
+1201|18-807 W Tochter Blue Kittel orig. HBS +1 Jung – Mutter 4004 & 4 x1. RegV|76224651|2026-12-28
+1201|24-492 W Sohn Crack 19 /Jet x Ace 820/ Sia orig. Rager - To. super 2026|76228216|2026-12-28
+1201|1)02543-26-1649 Manfred Tulodetzki|77539963|2026-12-28
+1200|22.) 05138-22-1077 V., Josef Kusser, fliegt 28 Preise mit 1.,5.,5.,7.,10.,18.,|73783796|2026-12-28
+1200|Absolut neuwertige Brieftaubentransportbox Geraldy wg. Aufgabe zu verkaufen|77258208|2026-12-28
+1200|428: Aus Sohn Olympic Wolfgang / Claire x Tochter Antar / April Leideman|77951119|2026-12-28
+1200|455: Sohn Eye of Finn / Jamie x Schwester TETSKE + NEW TETSKE Tom Van Gaver|78029244|2026-12-28
+1175|NL -22-8076576 org. Gebr. Leideman - To. Favorito x Vera|77980876|2026-12-28
+1175|NL 21-1034831 W fliegt bis 2025 50 Preise !!! gegen sehr hohe Taubenzahlen|75550917|2026-12-28
+1161.11|1- 1971-21-723 V Fliegt 1,1,1,2,7,9,10 Vater 82 24 Einsätze, davon 6 x 1. Konk.|73521524|2026-12-28
+1161|Pos. 21 820 W direkt aus dem Superpaar NL832 x StammW. 260 HIGHLIGHT!!!!|73511662|2026-12-28
+1161|NL-25-1095754 V So. Olympic Leo x To. Vetblauwe Jackpot Orig. Eijerkamp|76741807|2026-12-28
+1150|1. GÜNTHER PRANGE - Gutschein der Legende!|76181756|2026-12-28
+1150|18-600 V Sohn 387 x 230 Super Zuchtvogel!! orig. Vollmer-Vorspohl +1 Jung|76216329|2026-12-28
+1150|05138-24-2489 V. orig. J. Kusser - Enkel Olympic Rico|73202509|2026-12-28
+1150|8)02543-26-1651 Manfred Tulodetzki|77541862|2026-12-28
+1150|1511, W. - Schwester zu 3445: 3 x 1 Konkurs, zwei Mal Top-Ten in HESSEN|77225143|2026-12-28
+1140|414: Sohn Olympic Rico / Ella - 1. Nat. As-Taube KBDB x Schwester Olympic Rico|77916208|2026-12-28
+1115|DV 09024-26-190 W Eisprinzessin aus Iceman x Harmony|73473417|2026-12-28
+1112|Pos. 7 768 V aus direkter Tochter DE FLUP x Enkel DE FLUP Gebr. Herbots!!|73507929|2026-12-28
+1110|NL-25-1095239 V So. Nieuwe Olympiade x To. Vetblauwe Jackpot Orig. Eijerkamp|76738833|2026-12-28
+1105|1.) 05060-22-355 W. jährig 10 Preise mit 1.,1.,3.,8.,9.,11.,12.,15. Preis|73692202|2026-12-28
+1105|421: Aus Sohn CRACK 19 / JET x Tochter Ace 820 / SIA Gebr. Leideman|77923708|2026-12-28
+1101|438: Sohn CLAY / Schwester Speedy Grizzle x Tochter Grizzle Art / Romit Leideman|77990432|2026-12-28
+1101|25-1102 V Sohn 262 x To. Gigant 97 Team Kallen|75680063|2026-12-28
+1100|1.) 26-4470 Super Sohn Blizzard King Kittel x Doppelenkelin Blizzard King Kittel|74154811|2026-12-28
+1100|1552, W. - Stammvogel Geeloger x NL 25/624, Tochter 2e Nat. Asduif - Highlight!|77219997|2026-12-28
+1100|1130 V - Enkel Olympic Hurrican x Tochter De Herman - W. de Bruijn - SG Steffl|76270364|2026-12-28
+1100|Witwer Zellen|76317461|2026-12-28
+1100|Pos.10 8799 V Sohn KAISER FRANZ-JOSEF 1. As-Vogel BRD 2024|77239086|2026-12-28
+1100|Pos.25 354 V Enkel GOMEZ! Inzucht GOMEZ !! SpZ 7 mit 50/50 !!|77295944|2026-12-28
+1100|Pos.27 939 W Tochter IBRAHIMOVIC x GUST WEIBCHEN! Highlight! Sp 6 mit 50/50|77296317|2026-12-28
+1100|6305 W aus Wonder Rico - Vater 3110/3111w mit 1.,1.,2.,2.,2., x eigene Enkelin|77936120|2026-12-28
+1100|427: Aus Sohn Olympic Wolfgang / Claire x Tochter Antar / April Leideman|77951098|2026-12-28
+1100|453: Aus Sohn CRACK 19 / JET x Tochter Ace 820 / SIA Gebr. Leideman|78010600|2026-12-28
+1075|1206V: aus MATA HARI, 16.AS-Weibchen BRD 2023, u.a. 1.,5.,6.,7.,usw|76007048|2026-12-28
+1074|60.) Highlight aus Sohn x Tochter ROMARIO|74839210|2026-12-28
+1070|73 DV-08897-3206 SG Steffl 97. Konkurs Finale 435 km|76331660|2026-12-28
+1070|403: Aus Sohn CRACK 19 / JET x Tochter Ace 820 / SIA Gebr. Leideman|77899441|2026-12-28
+1051|415: Aus Monello / Selassie x Tochter CRACK 19 / Jasmin Gebr. Leideman|77919740|2026-12-28
+1051|416: Aus Monello / Selassie x Tochter CRACK 19 / Jasmin Gebr. Leideman|77920381|2026-12-28
+1051|7. FCI Finale 505Km DV-09410-26-613 ZG Helios|73718929|2026-12-28
+1050|454: Aus Sohn CRACK 19 / JET x Tochter Ace 820 / SIA Gebr. Leideman|78010747|2026-12-28
+1050|437: Sohn CLAY / Schwester Speedy Grizzle x Tochter Grizzle Art / Romit Leideman|77990413|2026-12-28
+1050|440: Sohn Ace 820 / Sia - 3 x 1. Konkurs x Tochter Jahan / Frida Leideman|77990495|2026-12-28
+1050|04391-24-469 W Sohn Uranus orig.de Bruijn x Enkel Di. Caprio 657 orig. Hilleke|76379756|2026-12-28
+1050|Hermes-Jungtauben-Regal (115 Plätze) mit Kotband|76902086|2026-12-28
+1050|1502, W. - 3522, 3x1e u. 8. As-Vogel BRD x 3640, Geeloger x Wels-Täubin|77221382|2026-12-28
+1050|2)02543-26-1641 Manfred Tulodetzki|77540275|2026-12-28
+1050|4)02543-26-1638 Manfred Tulodetzki|77540683|2026-12-28
+1050|6)02543-26-1642 Manfred Tulodetzki|77541162|2026-12-28
+1050|Pos.27 3655 V Doppelenkel EALSWITH 1. As-Tb. Golden Race 2022|74924750|2026-12-28
+1050|DV 09024-24-166 Original Robert Maaß. Sohn Hattrick × Lucky Saganne|75027039|2026-12-28
+1050|1106W: direkt aus JUNIOR CRACK, Vater 15.,30.,+ 44. AS-Weibchen Verband|75343576|2026-12-28
+1050|1205V: aus MATA HARI, 16.AS-Weibchen BRD 2023, u.a. 1.,5.,6.,7.,usw|76006762|2026-12-28
+1050|22-800 V Sohn Famous 54 orig. HBS - Super Zuchtvogel Kinder fliegen Spitze pur|76212347|2026-12-28
+1050|22-749 W Top Zuchtweibchen - Sohn Goed Grijs x Enkelin Goed Grijs orig. Rager|76225969|2026-12-28
+1050|23-3312 W Vollschwester 9117 =Mutter 3110-3111 –Tochter 3312 schon 2x 1. Konkurs|76229667|2026-12-28
+1050|5. Finale 550km PL 0163-26-3931 Tadeusz Gierczak|74042975|2026-12-28
+1050|10. Finale 550km DV 09210-26-6088 Team Work 16.As-Taube|74044287|2026-12-28
+1050|04391-24-469 W Sohn Uranus orig.de Bruijn x Enkel Di. Caprio 657 orig. Hilleke|73387402|2026-12-28
+1050|45. FCI Finale 505Km PL-0231-26-10496 Maziarz Racing Team|73728017|2026-12-28
+1005|452: Sohn Olympic Rico / Ella - 1. Nat. As-Taube KBDB x Schwester Olympic Rico|78010498|2026-12-28
+1002.5|06336-22-282 W - Fliegt 13/13 Preise und 1.Konkurs Wien 680 km aus dem Leideman|73670688|2026-12-28
+1001|04391-26-881 - aus So. SECRETARIAT - Willem de Bruijn|78018016|2026-12-28
+1000.01|5. Konkurs Nötzelmann, Dirk 08969-26-817 1.As-Taube mit 4/4 Preise und 372,1 As-|73863771|2026-12-28
+1000|02: 601W: Derby Blue 502 RV-Bester x Tochter RV-Bester x 7. ASW BRD|74027428|2026-12-28
+1000|4. FCI Finale 505Km DV 0263-26-740 Team Weis #MAJN1|73717474|2026-12-28
+1000|Pos. 16 100 W direkt aus Miss Hannut bestes Weibchen 2026 x Sohn JET Leide!!|73511552|2026-12-28
+1000|31. White Wizard (4. Nat. AS Vogel + 1. RegV) X AS2372|74770292|2026-12-28
+1000|575, W. - NL 23/567, Chibo x NL 24/472, Tochter Uncle Goed Grijs - Top!|74826749|2026-12-28
+1000|1574, V. - 947, 2x1e, 6. As-Vogel BRD x 98, Schwester 482, 3. As-Vogel BRD|77220594|2026-12-28
+1000|7)02543-26-1628 Manfred Tulodetzki|77541628|2026-12-28
+1000|Massive, begehbare Voliere zu verkaufen!|77647703|2026-12-28
+1000|Massive, begehbare Voliere zu verkaufen!|77664262|2026-12-28
+1000|444: Aus Sohn Pei Jun / Pilar x Tochter Favorito / Vera Gebr. Leideman|78004931|2026-12-28
+1000|447: Aus Sohn Olympic Wolfgang / Claire x Tochter Antar / April Leideman|78007149|2026-12-28
+1000|448: Aus Sohn Olympic Wolfgang / Claire x Tochter Antar / April Leideman|78008074|2026-12-28
+1000|20 DV01769-26- 289 W Maverick x Tochter Blizzard Phantom|75317370|2026-12-28
+1000|POS. 27 Überraschung! Ein Highlight von einem Weltweit bekannten Spitzenzüchter!|75361770|2026-12-28
+1000|B-22-2130189 Tochter Olympic Jules Orig.Gebr.Herbots mit DNA|75526474|2026-12-28
+1000|NL-25-1053395 V Doppelenkelsohn Pitbull 777  Rarität !!!|76707435|2026-12-28
+1000|0901-26-119 W Stammvogel GIGOLO x Olympic Lady Orig. Pahl|76723401|2026-12-28
+985|18-9999 V Ringloser Jan orig. HBS super Zuchtvogel +1 Jung|76217516|2026-12-28
+985|Borgmann+Bonkamp|76447547|2026-12-28
+976|532 V Sohn Stammpaar 970x2040 5 Geschwister fliegen 1. Konkurse|77952735|2026-12-28
+976|Pos.30(248 W )Eine Schwester der besten Taube im Reg.401. Tochter ,,Pei yun 999|77730143|2026-12-28
+976|23-3211 W Speedy Girl mit 3 x 1. Konkurs RegV 416 vs. 3.744 / 2.824 & 1.214 Tb.|76199718|2026-12-28
+976|7829 W - Direkt aus The Ace x Miss Thessaloniki - Orig. Fam. Söllner|75380073|2026-12-28
+975|80. FCI Finale 505Km PL-0231-26-10636 Maziarz Racing Team|73735158|2026-12-28
+975|27.Konkurs Team Weiher 09835-26-666 Enkel ROMARIO|73866579|2026-12-28
+975|3. Finale 550km DV 02733-26-3691 Familie Soellner #MA0BK|74042779|2026-12-28
+975|1.)09835-26-665 W aus Sohn x Enkel ROMARIO|74210209|2026-12-28
+975|NL-23-9582040 V Enk. Uncle Goed Grijs Orig. Gebr. Leideman|77890243|2026-12-28
+965|NL-23-9582320 V Doppelenkel Monello Orig. Gebr. Leideman|77817687|2026-12-28
+950|DV 09024-26-345 W Bella Blue aus Blue Strik x Gloria|73474414|2026-12-28
+950|Pos.9 3614 W Doppelenkelin Ealswith x Beocca|74923099|2026-12-28
+950|166. Finale 550km DV 06723-26-6178 Dieter Siebert + Yue Chen|74483379|2026-12-28
+926|19. FCI Finale 505Km DV-05425-26-1422 Markus Wiesnet #TTJ|73722079|2026-12-28
+926|65. FCI Finale 505Km NL-26-8549632 Visser - Meijboom|73732596|2026-12-28
+925|Pos.2 3116 W Vollschwester WONDER OF SLIVEN|74914138|2026-12-28
+925|DV-8528-23-25 W Das As 25 2026: 14/14 Preise 983,25 Asp.|75164034|2026-12-28
+925|2 DV01769-26- 288 W Maverick x Tochter Blizzard Phantom|75312554|2026-12-28
+925|04159-26-543 W Doppelenkelin B-07-043 (Letzte Chance! Kind 256)|75565076|2026-12-28
+913.99|96 W Tochter Stammpaar 970x2040 5 Geschwister fliegen 1. Konkurse|77960424|2026-12-28
+910|175: Aus Sohn World Best Pigeon 1037 Prange x Schwester World Best Pigeon 1037|77683315|2026-12-28
+910|59. FCI Finale 505Km DV 03391-26-838 Andreas Moeller|73731253|2026-12-28
+902|DV-02284-25-621 V geh - Heinz Leinkenjost aus dem Super Zuchtvogel 1298|76589857|2026-12-28
+901|Pos.22 3850 V NEVER SAY DIE x JACKY ONASSIS 1st Ace Halkidiki 2025|74924029|2026-12-28
+901|23-777 V Sohn Leide orig. Neuhaus & Sohn-Tochter 1. RegV vs. 1.156 Tb 507 km ´26|76208486|2026-12-28
+900|735 V - Direkt aus Sohn Finn x Enkeltochter Finn x Tetske - Tom van Gaver|75853984|2026-12-28
+900|Pos.31 3997 W Vollschwester WONDER OF SLIVEN|74924846|2026-12-28
+900|04391-21-455 W Tochter Di Caprio 657 Orig. Heinz Hilleke|76735111|2026-12-28
+900|426: Aus Sohn Pei Jun / Pilar x Tochter Favorito / Vera Gebr. Leideman|77950954|2026-12-28
+885|Pos. 12 789 V Direkt aus Sohn JET Orig. Leide x To. Olympic RICO TOP!!|73511006|2026-12-28
+880|Pos. 9 845 W direkt aus Tochter x Enkel OLYMPIC RICO Inzucht!|73508401|2026-12-28
+880|Highlight ! 01699-21-1473 W. orig. Neuhaus & Sohn - Tochter Leide Highlight !|75982709|2026-12-28
+876|30. Doppelenkel Olympic Magic 1. Nat. AS Vogel X Queen Victoria 8. Nat. AS Weib.|74769996|2026-12-28
+876|1538, V. - 3364, 13 Preise, 2x1e x NL 24/455, Tochter 1e Nat. Libourne|77232482|2026-12-28
+875|1585, W. - 465, Olympia WHO, 5 x 1e x 640, Enkelin Olympic 495, 5 x 1e|77233368|2026-12-28
+875|Pos.15 3982 V Doppelenkel MY MURPHY / Sohn WIMBLEDON|77242343|2026-12-28
+875|2186 W Direkt aus Olympic Supercrack 209 x Eigene Schwester Orig. Nieland|77168710|2026-12-28
+875|Platz 20. Barney (1. AS-Taube)|74118852|2026-12-28
+875|06046-23-143 V Direkt aus Der Fallengelassene x Lady Diamond Romy|74664247|2026-12-28
+860|443: Aus Sohn Pei Jun / Pilar x Tochter Favorito / Vera Gebr. Leideman|78002722|2026-12-28
+855|NL-25-1095837 V Sohn x Tochter Thorwald (So. Olympiade 003) Orig. Eijerkamp|76742598|2026-12-28
+855|❗ENKEL EL-ZARKA – VATER DER LEGENDÄREN GOED GRIJS (7× 1.) × MILTON❗|76278306|2026-12-28
+855|35. 786 (Vater 3. Nat. AS ´25) X Blue Pia, 1. Olympic, Mutter 1. Nat. AS BRD ´26|74770838|2026-12-28
+855|B-6012143 V Bruder White Man x Tocht. Superkoppel Meeuw/ Sister Unique 5 x 1.Pr|75490859|2026-12-28
+851|26 2076 W Highlight!!! Olympic Flash x Olympic Berta|77554654|2026-12-28
+850|Pos.13 765 V Spitze 6 / 50/50 Farbauge! Top-Vererber!!|77242004|2026-12-28
+850|Pos.28 3658 W Doppel-Enkelin Gigantenpaar! Direkt aus GIANT 6373 TOP!|74924769|2026-12-28
+850|Pos.13 3885 V HIGHLIGHT! Direkt aus SEMI SLIVEN x Wonder of Sliven|74923553|2026-12-28
+850|5 DV-09683-462 R+R Marien & T. Voltzke 22. Konkurs Finale 435 km / 4. konk. 246|76313062|2026-12-28
+850|33. Vollgeschw. 3. Nat. AS Junge ´26 - Zuchtass 493 X Vollschw. Olympic Magic|74770537|2026-12-28
+850|87. FCI Finale 505Km PL-074-26-6043 Arkadiusz Dysarz|73736380|2026-12-28
+845|17. FCI Finale 505Km PL-074-26-6013 Arkadiusz Dysarz|73720754|2026-12-28
+835|1223W: aus HALF CRIMSON x KIMBERLY, 2.AS-Weibchen Rheinland|76105248|2026-12-28
+835|Pos.25 3673 W Inzucht MURPHY´s LAW Willem De Bruijn!|74924594|2026-12-28
+826.01|Sohn NEW NATIONAL 1 Herbots|74234986|2026-12-28
+826|02971-26-2560 V. Vollbruder 1. und 21. AS-Vogel BRD 2020|75124938|2026-12-28
+826|W.A.de Bruijn Enkelin Murphys Law|75135768|2026-12-28
+826|23-142 V Fallengelassene x Lady Diamond Romy 935 Orig. Dreischoff/Krumtünger|76211789|2026-12-28
+826|24-1495 W Fast Boy 1573 x Speedy Girl Nl-1977 Leideman orig. Vollmer-Vorspohl|76215026|2026-12-28
+826|Pos.34 5532 W Top-Zuchtweibchen!! Mutter LAYLA 1. As-W. RegV + 1237 3 x 2-stel|77297702|2026-12-28
+825.01|1 DV01769-26- 382 V Inbreed Super Kittel B 264|75312038|2026-12-28
+825.01|Pos.22 3546 W Tochter IBRAHIMOVIC!!|77295352|2026-12-28
+825|Pos.23 8808 V Vollbruder SISSI = 1. As-Weibchen BRD 2024|77295571|2026-12-28
+825|24-659 W Tochter 262 x 888 (To. Anton Feldotto) aus unserem Stammpaar|75608308|2026-12-28
+825|23-376 W Tochter Lady Grizzle (Doppelenkelin Goed Grijs)|76210754|2026-12-28
+825|423: Sohn Allround Finn / To. Ricky x Tochter Dark Ace / Finn`s Tetske 54|77923827|2026-12-28
+825|5. BE26-6187478 Tochter 236 10 x 1° + 3° Provinziale As-Taube KBDB Antwerpen|76627249|2026-12-28
+825|7. BE26-6187468 Inzucht SohnOLR JAKE (1° SemiFinal Golden Algarve Team Kallen)|76630359|2026-12-28
+825|241 W Direkt aus dem Superzuchtpaar 213 x 524 Highlight|77164243|2026-12-28
+825|1487, V. - Bruder zu 3445: 3 x 1 Konkurs, zwei Mal Top-Ten in HESSEN!|77234580|2026-12-28
+825|1520, V. - 625, Geeloger x Wels-Täubin x 87, Enkelin FINN x TETSKE|77235480|2026-12-28
+825|9.) 04972-20-229 V Doppelenkel Olympiade 003 x Tochter 1201 Orig Heinz Bindacz !|75229741|2026-12-28
+825|92. Finale 550km DV 0263-26-834 Team Weis|74242810|2026-12-28
+825|10. Vollbruder Zuchtass OLYMPIC KITTY X Enkelto. GIGANT97|74764948|2026-12-28
+825|21. So. Superstar Little Rico X Vollschwester OLYMPIC KITTY|74768927|2026-12-28
+825|Pos.8 3609 W Tochter APHRODITE !! Top OLR Zuchtweibchen !!|74922984|2026-12-28
+825|Aus Sohn Kittel Dirk van den Bulck|74965643|2026-12-28
+815|432: Sohn Olympic Rico / Ella - 1. Nat. As-Taube KBDB x Halbschw. Olympic Rico|77965062|2026-12-28
+810|435: Sohn Eye of Finn / Jamie x Schwester TETSKE + NEW TETSKE Tom Van Gaver|77990368|2026-12-28
+806|16.) 05006-24-1255 V. Eltern fliegen 5 x 1. Preis, Top Vater x Tochterverpaarung|73757282|2026-12-28
+805|08288-23-1385 W So. x To. 1241 Orig. Manfred Meyerholz|75016831|2026-12-28
+805|04972-19-784 V Rarität!!!! Sohn B-07-043 x 1287 Orig. Heinz Bindacz|76736756|2026-12-28
+802|3043, W. - Portugiese x 8176, Enkelin Gallas - Orig. Beumer-Sandbothe(+)-Bialas|73511228|2026-12-28
+802|10 DV01769-26- 365 W Christiano x Schwester Rosita|75314237|2026-12-28
+802|2002W 2. RV, 2. TG (3RVen) und 8. RegV Beste Jgtb. 6/6Pr. 550 AsPkt u.a. 1.,2.|74945759|2026-12-28
+802|Enkel 520|76869849|2026-12-28
+801|441: Bruder Olympic Rico - 1. Nat. As-Taube KBDB 2020 x Schwester White Man|78001434|2026-12-28
+800|18. 730 V Sohn Armando x Tochter Golden King & First Lady|75169800|2026-12-28
+800|1204W: aus 9.AS-Vogel BRD x Vollschwester OLYMPIC CLEO|75947291|2026-12-28
+800|Pos. 33 763 W Direkt aus Zuchtass NL832 orig. Leide mit 9x1. Konk. x NL316Claire|73507718|2026-12-28
+800|Pos. 25 672 V aus Sohn Superpaar NL832 x 260 x To. Stammpaar 911/260|73585359|2026-12-28
+800|Pos. 31 796 V direkt aus Tochter x Enkel OLYMPIC RICO Inzucht Gebr. Herbots!|73632857|2026-12-28
+800|08528-24-447 W Reiseass 447 (26: 14/13 Pr. - 885,89 Asp)|74555009|2026-12-28
+800|Pos.6 3663 W Doppel-Enkelin Gigantenpaar!|74922915|2026-12-28
+800|Pos.7 3664 V Doppel-Enkel Gigantenpaar!|74922934|2026-12-28
+800|Pos.36 7350 W Tochter SISSI = 1. As-Weibchen BRD 2024 / 50er Farbauge!|77298081|2026-12-28
+792|Orig. Rene Vervoort|76157104|2026-12-28
+791|@ 103 - Mega Vererber 447 x 4, Halbschwester Mega Vererber 447 - Top!|73924647|2026-12-28
+784|Pos.20 3657 V Doppel-Enkel Gigantenpaar! Direkt aus GIANT 1386|74923971|2026-12-28
+780|06046-23-176 V Direkt aus Der Fallengelassene x Lady Diamond Romy|74665384|2026-12-28
+780|1239W: aus Vollschwester DRAGON, Vater der 900, 2. AS-Weibchen BRD 2026|76121143|2026-12-28
+779|1663 W Highlight Direkte Tochter Zuchtass B-431 Original Manfred Schuh|77960829|2026-12-28
+776|04401-26-149W SpZ5 1062x524 absolutes Highlight!!!|75433439|2026-12-28
+776|04401-26-150W Z6 (SpZ4) 1062x524 absolutes Highlight!!!|75433716|2026-12-28
+775|07454-21-105 W Super Reiseweibchen (2 x RV Beste) Orig. Spenner|74997777|2026-12-28
+775|17 DV01769-26- 317 V Blizzard King Kittel x Phantom Blizzard|75316793|2026-12-28
+775|Pos.16 3662 W Doppel-Enkelin Gigantenpaar!|74923629|2026-12-28
+775|Pos.30 3661 V Doppel-Enkel Gigantenpaar!|74924826|2026-12-28
+775|@ 99 - Mega-Vererber 447 x 976, Doppelenkelin Little Rico|73922451|2026-12-28
+775|6. Finale 550km UKR-2026-2434268 Team Romanyuk & Nenov|74043155|2026-12-28
+775|7. Finale 550km DV-0263-26-691 Team Weis #MAJN1 4. As.-Taube|74043682|2026-12-28
+775|13. Finale 550km DV 0263-26-832 Team Weis|74044751|2026-12-28
+775|1589, V. - 3580, Onkel 947, 6. As-Vogel BRD x 71, Halbschwester 6. As-Vogel BRD|77222669|2026-12-28
+770|Pos. 13 754 W aus direkter Tochter DE FLUP x Enkel DE FLUP Gebr. Herbots! TOP!|73852136|2026-12-28
+765|DV-04984-26-1200 V bl - Franziska und Tim Brück aus Sohn Olympic Magic|76599877|2026-12-28
+760.05|Pos.14 3981 W Doppelenkelin MY MURPHY / To. Wimbledon RegV-Beste|77242149|2026-12-28
+757|2033W 11. RV AS Beste sowie 18. RV Beste Jungtaube 6/5 Preise mit 335 AsPKt|74983810|2026-12-28
+755|H & F Sander|75933146|2026-12-28
+755|04391-26-1132 - aus Vollbruder RICO X To. Little RICO|78018893|2026-12-28
+751.5|1. So. Little Rico, Kallen x To. 334, 3x 1.KK E. Schlüter|74673673|2026-12-28
+750|Platz 9. Team Krümmelbein (2. AS-Taube)|74117401|2026-12-28
+750|Porsche 911 x Prince Porsche|74331743|2026-12-28
+750|Tochter ,,Lena‘‘ Algarve Siegerin 2019 ORG. Veenstra|74576436|2026-12-28
+750|Pos.19 3577 W Br. BEOCCA x Eijerkamp/Leidemann / Schw. Top-Flieger !|74923858|2026-12-28
+750|21-2268 W Tochter Anton Org. Feldotto|75513178|2026-12-28
+750|Ein Vogel mit DNA Zertifikat|75958317|2026-12-28
+750|1211V: aus Sohn OLYMPIC RICO x Tochter 101, 8.AS-Vogel BRD, W.Roeper|76009183|2026-12-28
+750|2412 W Direkt aus Zuchtas 620 x 442 (Vollschw. Olympic Supercrack 209)|77168813|2026-12-28
+750|Benzing M3 +Live|77815164|2026-12-28
+750|406: Aus Sohn Eye of Finn / Jamie x Vollschwester TETSKE + NEW TETSKE|77900405|2026-12-28
+746|2041W 9. RS AS Beste, 12.TG Beste Jungtaube 6/5 Preise 448 AsPkt, 2 vs. 1775 Tb.|74990422|2026-12-28
+744|202: Das Beste zum Schluss: Direkt aus Joker 1050, dem neuen Topper! Anton pur!|75547741|2026-12-28
+740.2|NL-25-1096878 V Jackpot 379 x Tochter Vetblauwe Jackpot Orig. Eijerkamp|76743414|2026-12-28
+735|1049 V Joker Enkel Romario x Tochter Pitje org.H. J. Hallmann Highlight|74692057|2026-12-28
+735|30.Ayrton – Enkel aus Luka Modric (1. nat. As) × Pure Gold (1. nat. As)|78087734|2026-12-28
+735|Pos.17 3989 W Aus Top-Paar 3388 x 345! Vielleicht die Letzte ?!?|77242721|2026-12-28
+732|06559-24-4701 V - aus Artus X RomyOriginal Kersting & Söhne|73676200|2026-12-28
+732|1237W: aus Sohn LEIDE x Vollschwester MISS BEAUTIFUL, 1.AS-Weibchen BRD 22|76120071|2026-12-28
+731|1504, W. - 680, Sohn Stammpaar 329 x 900 x 983, Tochter Geeloger x Wels-Täubin|77234078|2026-12-28
+730|Pos. 20 760 W aus Sohn neuen Superstar bei den Gebr. LeidemanLATE MONELLO|73511645|2026-12-28
+730|1537, V. - 3364, 13 Preise, 2x1e x NL 24/455, Tochter 1e Nat. Libourne|77220314|2026-12-28
+730|29. Super Derby 650km UKR-26- 2235415 Maruniak Andrii 32 As-Taube|74085960|2026-12-28
+726|Pos.11 3671 V Doppel-Enkel MY MURPHY! 100% W.A. De Bruijn!|74923364|2026-12-28
+725|DV 09024-26-360 W Luna aus Lionel x Fortuna|73475352|2026-12-28
+725|DV 09024-26-395 W Niki aus Nitro x Lieke|73475759|2026-12-28
+725|29- 1971-25-815 W Highlight Direkte Tocht. 82 1971-15-82 6 X 1 Konk.|73701035|2026-12-28
+725|4e Final 670 km - 02312-26-1608 - Team Gold Pigeons Germany|74109560|2026-12-28
+725|96. Finale 550km Port-2026-6002528 Micael Pedras & Pedro Porto|74243743|2026-12-28
+725|16: 625: RV-Bester Derby Blue 502 x To. RV-Bester x 7.ASW BRD 3535 TIPP!!!|74249428|2026-12-28
+725|224. Finale 550km PL 0163-26-3672 Tadeusz Gierczak|74553867|2026-12-28
+725|W.A.de Bruijn aus Sohn Jacob x Tochter Murphys Law|75146829|2026-12-28
+725|Spitze! Tochter 14. AS - Weibchen BRD 2025 mit 1005 ASP x super 333!|75419040|2026-12-28
+725|25-1070 W Sohn Olympic Bonny x Tochter Gigant 97 Team Kallen|75615223|2026-12-28
+725|25-1114 W Tochter 262 x 888 (To. Anton Feldotto) aus unserem Stammpaar|75617405|2026-12-28
+725|B20 5031861 V Halbruder Olympic Rico, Vrancken Berden|75641422|2026-12-28
+725|07728-23-359 V Pechvogel 359 24: 12/12 Pr. - 897,91 Asp. ABER!!!!!|77462238|2026-12-28
+725|6.Sohn 12. As-Vogel BRD – Mutter direkt aus FINN × Finn’s Dream|78072624|2026-12-28
+722|Pos. 12) 7686-26-528 Eltern fliegen 5 x 1. Konkurs !!!|75464409|2026-12-28
+721|16. Linienzucht Hurrican 51 X Zuchtass 650, To. Mega-Paar 97x957|74768120|2026-12-28
+720|622 W - Schwester Braveheart 660 - Mutter zu 1e Derby Zagreb - Orig. ZG Helios|73681478|2026-12-28
+720|9.) 05060-22-335 V. Empfehlung ! TOP-Zuchtvogel, Kinder fliegen zweistellig!|73693571|2026-12-28
+720|2411 W Direkt aus Zuchtas 620 x 442 (Vollschw. Olympic Supercrack 209)|77161188|2026-12-28
+710|19.Konkurs Team Coco 09773-26-366 Lambrechts/van Mechelen/de Bruijn|73865787|2026-12-28
+710|TSS 2508 12. As-Vogel DBV x 1. As-Weibchen RegV 416|76120837|2026-12-28
+710|04391-26-763 - aus So. Uranus - Willem de Bruijn|78017524|2026-12-28
+710|27 V - Sohn Halbbr. Messi x Superstargirl - Orig. Fam. Söllner|75315545|2026-12-28
+705|21. FCI Finale 505Km DV-09410-26-605 ZG Helios|73722745|2026-12-28
+705|Pos. 17 782 W aus direkter Tochter DE FLUP x Enkel DE FLUP Gebr. Herbots! TOP!|73511569|2026-12-28
+705|04391-21-460 V Sohn Zuchtas 219 (Nestbr. 220) Orig. Heinz Hilleke|76735576|2026-12-28
+705|Pos.33 7456 W Tochter FAVORIT / Spitze 5|77297508|2026-12-28
+701|24-4303 W Tochter Queen Rico 3110 x Sohn Olympic Antonia 1040|76212658|2026-12-28
+701|52 DV-09740-671 TKG Racing 75. Konkurs Finale 435 km / 6. As Taube|76327963|2026-12-28
+701|Pos.14 SG Vollmer/Vorspohl Sohn Pokerass 387 x To. 230|78111564|2026-12-28
+700|Pos.6 752 W Schw. WHITNEY 4 x 1. / SpZ 6 mit 50er Glasauge!|77237134|2026-12-28
+700|Pos.21 6086 W RV-Beste! 13/13! Mutter von RV-Bester! HIGHLIGHT! 50er Auge!|77295167|2026-12-28
+700|Pos.35 6022 V 3 x 2-stellig! Sohn 899!!|77297894|2026-12-28
+700|6232 V Princess Rico 3111w - 2 x 1. Preis RegV 416 x Bruder Felix orig Leideman|77930622|2026-12-28
+700|❗Gebr. Leideman, 2× GOED GRIJS – 7× 1. Konkurs! OLYMPIC WOLFGANG × ARTURO/TILA❗|76224942|2026-12-28
+700|20-10 V Vollbruder 1040 & Vater 3211 mit 3 x 1. RegV 416|76225247|2026-12-28
+700|51 DV-08897-3170 SG Steffl 74. Konkurs Finale 435 km|76327860|2026-12-28
+700|10.) 05060-26-299 aus Stammvogel 130, Vater kostenlos hierzu !!|73693630|2026-12-28
+700|13. FCI Finale 505Km Portugal-26-6008222 Pedro & Ivan Porto #MAPJS|73720037|2026-12-28
+700|28.) 04750-24-40 V., Top-Vogel aus So. De Gus x Enkelin De Gus x Big Boss|73783904|2026-12-28
+700|1. Finale 550km UKR 2026-2295309 Pavlo TUR|73901933|2026-12-28
+700|12. Finale 550km PL-0163-26-3936 Tadeusz Gierczak|74044612|2026-12-28
+700|86e Final 670 km - 02002-26-107 - Team Bebe Nite - Florin Dovinca|74162187|2026-12-28
+700|Leidemann Sohn Charley x Tochter Crack 19|74320111|2026-12-28
+700|1. 2 W Sohn Armando x Tochter Golden King & Golden Princess|74545156|2026-12-28
+700|3. So. 1. AS Vogel BRD22 X Super Reiseweibchen 1039 (Enkelto. GIGANT97)|74765219|2026-12-28
+700|34. Doppelenkel: So. Little Rico x OLYMPIC KITTY X To. Little Rico x Last Ace|74770192|2026-12-28
+700|Käfig 1: CH-26-9064 M - DIREKT aus Sohn Thomas 6, Original Ganus|75036117|2026-12-28
+700|01769-24-495 W Sohn Grizzle Best Kittel x To. Grizzle Best Kittel orig. A.Drapa|75780605|2026-12-28
+700|BE-815 W - Direkt aus Sohn Ricky x Enkelin Finn x Tetske - Tom van Gaver|75891416|2026-12-28
+700|DV05176-21-1648 W So. 593 4. As-Vogel 2010 x To. B616xTo. Olympia|76165967|2026-12-28
+700|424: Sohn Allround Finn / To. Ricky x Tochter Dark Ace / Finn`s Tetske 54|77950895|2026-12-28
+700|1305 V Highlight aus Bruder Jackpot 7x1e x Tochter Wonderboy 6x1e|77953141|2026-12-28
+700|Außen Stand-Voliere|78007688|2026-12-28
+691|20-78 V Sohn 387 x 230 super Zuchtvogel 2-Stelig & Spitze orig. Vollmer-Vorspohl|76228805|2026-12-28
+690|186: Racer 1414 mit 10 Preisen & 986 As-Pkt. x Top-Tochter Anton mit Spitze!|75547292|2026-12-28
+686|13. So. Olympic Magic 1. AS BRD25, 1. Int. WBP X To. Little Rico 1. Nat. Olympic|74767493|2026-12-28
+685|6236 W Sohn Claire orig. Leideman x Mutter 3111w= 2 RegV Siege 2025 & 3.,3.,3.,6|77930808|2026-12-28
+681|V Video 26 927 Schwestern fliegen 2026: 14/14 + 13/14 2025: 14/14 + 11/14|73585047|2026-12-28
+680|24-709 W Tochter 262 x Olympic Berta|75611388|2026-12-28
+680|Pos. 4 759 aus Sohn neuen Superstar bei den Gebr. LeidemanLATE MONELLO|73507617|2026-12-28
+676|04391-24-1200 V orig. Hilleke ASS 85 orig. Roeper x To. Willems Hurrican 497|73387969|2026-12-28
+676|24-828 W Miss Grizzle Best Kittel orig. Kemper Pigeons|76229260|2026-12-28
+675.99|1308 W Direkte Tochter Stammvogel 1111 Sohn Wonderboy´s Enoog|77955205|2026-12-28
+675|442: Aus Monello / Selassie x Tochter Olympic Wolfgang / Claire Gebr. Leideman|78002533|2026-12-28
+675|04391-23-1221 W Sohn EL ZARKA x Tochter LEIDE Orig. Heinz Hilleke|77452550|2026-12-28
+675|26 BE-6161117 Expo Houten - Van Rooy 44. Konkurs Finale 435 km /9. Semi 303 km /|76324323|2026-12-28
+675|264 V. Van den Bulck x Van den Bulck TOP !!|76494877|2026-12-28
+675|8.) 05060-24-55 V. Eltern fliegen 5 x 1. Preis, Top Vater x Tochterverpaarung !!|73693512|2026-12-28
+675|06336-26-48 W - aus Leideman X der 17 Tochter Leideman fliegt 1.Konkurs|73806088|2026-12-28
+675|3110, W. - Portugiese x 1390, Enkelin Prange 1037 - Beumer-Sandbothe(+)-Bialas|74275343|2026-12-28
+675|Käfig 15: 01777-26-511 M - aus ZG Helios Stammvogel Braveheart 614|75036600|2026-12-28
+675|57. Finale FCI 500km CRO 26-38946 Denis & Klara Culic|75102027|2026-12-28
+675|125 V - EINMALIGE CHANCE - Sohn The ACE - Orig. Fam. Söllner|75320807|2026-12-28
+670|33. So. 1037 x 515 G. Prange x Reiseass die 18, To. 334 E. Schlüter|74678794|2026-12-28
+667|4. BE26-6187459 Enkel GUST OF STEEL (SG Steffl Kaiser Franz-Josef)|76627013|2026-12-28
+660|2185 V Direkt aus Olympic Supercrack 209 x Eigene Schwester Orig. Nieland|77161893|2026-12-28
+660|408: Aus Sohn Cobalt / Ady An x Tochter Olympic Wolfgang / Claire Gebr. Leideman|77913018|2026-12-28
+656|6094 V Doppelenkel Goed Grijs (Sohn NL-998) x Olympic Antonia 1040|77924989|2026-12-28
+655|DV 09024-26-380 V Hermes aus Hermann x Goldmarie|73475108|2026-12-28
+655|17.) 26-4392 Sohn Olympic Rico x Tochter Little Rico|74159262|2026-12-28
+655|1084: TOP!! Sohn Porsche911/Louise x Tochter Prince Porsche, Original PEC|77459134|2026-12-28
+651|04117-26-2587 Spendentaube Team Kallen|77403394|2026-12-28
+651|19. Finale 550km PL-0231-26-10277 Maziarz Racing Team C|74045588|2026-12-28
+651|25-1026 W Tochter 262 x Olympic Berta|75614053|2026-12-28
+651|B-24-7902 W Tochter Crazy Fighter orig. Gebr. Herbots - Kinder super Spitze!!|76200506|2026-12-28
+650.1|1185 W - Sohn De Gus x Halbschwester Big Boss - De Beer/Roeper - HIGHLIGHT|77024181|2026-12-28
+650|2410 V Direkt aus Olympic Supercrack 209 x Reiseas 66 Orig. Nieland|77165596|2026-12-28
+650|Pos.26 600 W SpZ 6 mit 50er Farbauge!! Doppelenkelin GUST WEIBCHEN!! TOP!|77296130|2026-12-28
+650|1551 V Highlight Direkter Sohn Wonderboy´s Enoog Orig. Manfred Schuh|77951142|2026-12-28
+650|orig. A. & W. Drapa|75857955|2026-12-28
+650|Original Schuh Top Vogel|74662399|2026-12-28
+645|433: Aus Sohn Yan / Claire x Schwester Claire - 3 x 1. Konkurs Gebr. Leideman|77965087|2026-12-28
+641|449: Aus Monello / Selassie x Tochter Olympic Wolfgang / Claire Gebr. Leideman|78008750|2026-12-28
+640|1219W: aus Vollbruder MISS BEAUTIFUL x KASANDRA, 13 Preise mit 1.KK|76101125|2026-12-28
+637|18-1053 W Zucht&Reise Ass 1053 - To. Speedy Girl = 3 x 1. RegV +1 Jung|76204357|2026-12-28
+636|06046-22-178 W Sohn Special 900 x Tochter Fallengelassene Orig. Dreischoff|76618670|2026-12-28
+636|04159-26-582 V So. 339 x To. Pei Jun x Tochter Pei Jun|75560025|2026-12-28
+636|04159-26-595 W Doppelenkelin B-07-043 Letzte Kind 81 was abgegeben wird!|75569448|2026-12-28
+630|DV 09024-26-370 V Apollo aus Hermann x Goldmarie|73471408|2026-12-28
+627|23-597 W Tochter Asvogel Dampfhammer 77 orig. HBS|76210009|2026-12-28
+627|Pos. 23) 1056 - Bruder 1. ASTAUBE Talent Quatro 2026 geg. 1809 Tauben|77117084|2026-12-28
+626|04391-26-764 - aus So. Uranus - Willem de Bruijn Spitze PUR|78017767|2026-12-28
+626|14e Final 670 km - RO-26-1155746 - Team Cajvana OLR|74108146|2026-12-28
+626|17. Topvererber 2408 X Zuchtass 1692|74767236|2026-12-28
+625|20. Vollgeschw. MAYA- 5. Nat. AS Weib ´25, 1. RegV - Blue Magic X Zuchtass 2305|74768824|2026-12-28
+625|5 DV01769-26- 263 V Inbreed Porsche 911 Laurend-Lucy|75313185|2026-12-28
+625|Tochter Anton Orig. Feldotto & Söhne|74286883|2026-12-28
+625|DV 09024-26-377 V Maximus aus Hulk x Lissy|73474659|2026-12-28
+625|286 V - Sohn Bruder 856 - 3e As-Taube Victoria Falls x Enkeltochter Gigantenpaar|73631093|2026-12-28
+625|01549-26-2423 V Mister Goldcup x Blue 056 Orig. Vollmer/Vorspohl|78031023|2026-12-28
+625|70 NL-8219341 Team Jafra 94. Konkurs Finale 435 km / 19. Semi 303 km / 5. As Tau|76331257|2026-12-28
+625|2. BE26-6092552 Tochter 1° Provinzial Blois|76624244|2026-12-28
+620|4-1971-23-92 V Highlight Direkte Sohn 82 1971-15-82 6 X 1 Konk.|73495932|2026-12-28
+612|25-1001 V Sohn 262 x 888 (To. Anton Feldotto) aus unserem Stammpaar|75677641|2026-12-28
+611|1240V: aus Vollschwester DRAGON, Vater der 900, 2. AS-Weibchen BRD 2026|76121577|2026-12-28
+611|24-4241 V Perfect Boy - Lady Diamond Romy 935 x Vollbruder Felix orig. Leideman|76201897|2026-12-28
+611|Orig. ZUMDIEK – Enkelin NATIONAAL POGACAR & THE MIRACLE – KITTEL / HARRY –|77388804|2026-12-28
+610.03|23.) 07259-20-355 W., Hubert Borker aus 2 Original Van den Bulck, Inzucht Kittel|73783813|2026-12-28
+610|20. Super Derby 650km PL-0441-26- 13021 team NATIONAL 33 As-Taube|74083411|2026-12-28
+610|1326, V. - 1692, 13 Pr. 11. As-Vogel BRD x 864, Schwester 947, 6. As-Vogel BRD|77231586|2026-12-28
+601|29.) 05060-26-278 W., Vater 1071 fliegt in 2 Jahren 23 Preise mit 3 x 1. Preis|73783921|2026-12-28
+601|2. So. Golden 285 (1+9. Nat. AS+Olympiagold) X To. Dream FINN - Schw. 1. vs 1471|74764890|2026-12-28
+601|Platz 4. Team Teufelsmoor|74116849|2026-12-28
+601|NL-25-1095256 V So. Vetblauwe Jackpot x Doppel Olympic Leo Orig. Eijerkamp|76740335|2026-12-28
+601|Pos.32 4537 W Enkelin BOR Leidemann|77297323|2026-12-28
+601|04159-26-560 Spendentaube Ingo Zager|77403494|2026-12-28
+601|01549-24-1516 W Aus Blue Sky x Tochter Crack 19 Vollmer/Vorspohl|77886837|2026-12-28
+601|15. Br. 1. RegV Beste ´22+23 X Last Ace (10. Nat. AS Weib. 2025)|74767818|2026-12-28
+600.01|0901-24-555 W Tochter Stammvogel GIGOLO Orig. Pahl|76708955|2026-12-28
+600|504 W Direkte Tochter Spitzenflieger 1105 mit 3x1 Konkurs Mutter fliegt 12/12 Pr|77953365|2026-12-28
+600|227 W Tochter Superzuchtpaar 970 x 2040 Tochter fliegt 1. Konkurs 422 km|77956570|2026-12-28
+600|446: Sohn Allround Finn / To. Ricky x Tochter Dark Ace / Finn`s Tetske 54|78006509|2026-12-28
+600|DV 09024-26-344 V Blue Magic aus Blue Strik x Gloria|73455470|2026-12-28
+600|DV 09024-26-366 V Herkules aus Hulk x Lissy|73472189|2026-12-28
+600|DV 09024-26-385 W Leyla aus Nitro x Lieke|73472649|2026-12-28
+600|Enkel 003 Leo Heremans|73496093|2026-12-28
+600|83 V Sohn The King M. Ganus x Tochter Thomas 6 Kornelius org.Kornelius Winner|73650713|2026-12-28
+600|47. 26-1722 V Orig.Leideman BODO x LEAxLate MonelloxRosa Orig. Leideman|74097794|2026-12-28
+600|5e Final 670 km - UA-26-777-375 - Team Viacheslav Boichev|74109420|2026-12-28
+600|135e Final 670 km - RO-26-0937649 - Team Chempions OLR|74208744|2026-12-28
+600|Manfred Schuh Top Weibchen|74663472|2026-12-28
+600|1090 W Enkel Remus x T. Romulus x Artemis Enkl. Romario org. H. J. Hallmann TOP|74692358|2026-12-28
+600|972 W Sohn Romario x Tochter super Zuchtpaar Peter Fuschera OLR Spezialist TOP|74692473|2026-12-28
+600|201: Sohn Anton x Tochter Superstar 45  Direkt aus Joker 1050, dem neuen Topper|75546052|2026-12-28
+600|255: HIGHLIGHT: Weltklasse Ebenbildsohn der Señorita 1290, Inzucht auf den Anton|75546153|2026-12-28
+600|233 W - Topvererber BE-279 x Enkeltochter Finn x Tetske - Tom van Gaver|75852761|2026-12-28
+600|718 V - Direkt aus Sohn Finn x Enkeltochter Ornat - Van Gaver/Ganus|75892343|2026-12-28
+600|NL-17-1330384 V Halbr. Geeloger x Tochter Geeloger Orig. Koen Minderhoud|76806538|2026-12-28
+595|Benefizauktion: 04117-26-2659, Original Team Kallen|74916639|2026-12-28
+592|7. Gerhard Kemmler 03582-26-2437W, Tochter der Ausnahmetaube Roya|77688856|2026-12-28
+591|08528-23-8 W Tochter Ass 1522 (26: 14/11 Pr. 24: 14/11 Pr. 23: 14/14 Pr)|74552712|2026-12-28
+587|5.) 05060-23-830 V. Miterringer der 17. Jähr.Meisterschaft 2024 BRD|73693333|2026-12-28
+585|675 W - To. World Pair - Sohn Halb. Messi x Superstargirl - Orig. Fam. Söllner|75384673|2026-12-28
+582|13.) 05060-20-182 V. fliegt zweijährig 10/10 Pr. mit 1. Preis|73757092|2026-12-28
+580.55|03806-25-295 W To. 3. AS-Vogel BRD Orig. Liermannn|74990633|2026-12-28
+580|04391-25-1047 V Sohn Westfalens Nr. 1 Orig. Heinz Hilleke|76736856|2026-12-28
+576|NL-17-3708167 W Tochter Super Duifje 360 Orig. Koen Minderhoud|76806605|2026-12-28
+576|Taube J. u. W. Arning|77243637|2026-12-28
+576|221 V top Leideman Vsater aus Br. Speedy Grizzel (So. Goed Grijs)|73502026|2026-12-28
+576|151. Finale FCI 500km DV 06723-26-6195 Dieter Siebert|75788190|2026-12-28
+576|Pos.5 3297 W NEVER SAY DIE x JACKY ONASSIS 1st Ace Halkidiki 2025|74922896|2026-12-28
+575|1213V: aus Vollbruder OLYMPIC BLUE PRINCESS x 15.AS-Weibchen BRD 2023|76009824|2026-12-28
+575|gebe ein Jungtierregal ab mit Kotband|73646700|2026-12-28
+575|Habru TaubenVoliere|73847922|2026-12-28
+575|41.) 05060-25-608 W., Jungflug 1. Preis, jährig 8 Preise 2974 Prkm mit 2., 8.,|73856858|2026-12-28
+575|Tochter Premier my Price - Mike Ganus|73952076|2026-12-28
+575|03294-25-631 V orig. P.Rager Sohn Olympic Wolfgang NL-678 xTochter Antar NL-578|73388464|2026-12-28
+575|75. Finale 550km NL-26-4650872 Gert Rotman & Daniel Brandt|74236740|2026-12-28
+575|Verkaufe Unikon- Anlage wegen Sportaufgabe|74471393|2026-12-28
+575|199. Semifinale CH-26-8784 ZG Helios|74902218|2026-12-28
+575|Gutschein Nr. 83 Afrikapro|75341544|2026-12-28
+575|❗Highlight ❗1. AS-Taube des Jahres 2026 × 5. AS-Taube Monat Juni BRD|76075954|2026-12-28
+575|DV-09737-26-935 oder 936 - Thomas Schnappauf, Der Käufer kann eine auswählen!|76521871|2026-12-28
+575|Pos.12) 675 W - Direkt aus Sohn Finn x Enkeltochter Ornat - Tom van Gaver|77315366|2026-12-28
+575|26 2060 W Schwester Olympic Flash (Enkel 262, Olympic Berta, To. Gigant 97)|77552387|2026-12-28
+575|Orig. Gebr. Leideman|77923541|2026-12-28
+560|392, Aus Top Zuchtpaar 15-5 x 14-82 mehrere Geschwister fliegen zweistellig|75411544|2026-12-28
+555|206: Tochter Golden Eye 94  Beste Taube & 2. As-Vogel im RegV mit 1., 1., 2. Pr|75547501|2026-12-28
+555|24-2204 V Sohn Oskar 959 orig. HBS –Schwester gibt bei SG Holtrup 1. Asweibchen|76227149|2026-12-28
+555|44. Finale FCI 500km DV 0849-26-4 Karl-Heinz Koch|75092233|2026-12-28
+555|NL-22-473 ORIG. FAM. EIJERKAMP/DIAMANT/TRIPPLE 5/ RACHEL/GOED GRIJS HIGHLIGHT!!|75125614|2026-12-28
+555|193 V etwas besonderes aus So. 998 x To, 998 (Kinder Goed Grijs)|73462436|2026-12-28
+555|4. Finale 550km DV 0263-26-781 Team Weis #MAJN1|74042836|2026-12-28
+555|SG Beumer-Sandb. & Bialas - Sohn Portugiese x Orig. Günter Prange 509/518|77910409|2026-12-28
+555|2040 W Highlight Reiseass jährig 12/12 Pr. 2.bestes jähriges Weibchen Bayerns|77952553|2026-12-28
+555|431: Sohn Olympic Rico / Ella - 1. Nat. As-Taube KBDB x Halbschw. Olympic Rico|77964487|2026-12-28
+552.01|2014V 6/5Pr. 292 AsPkt, 1.vs 3276 Tauben, Olympia pur!!!!|75007457|2026-12-28
+551|88. Super Derby 605km NL-26-8549623 Visser - Meijboom 45 As-Taube|74233987|2026-12-28
+551|1. DV 06367-26-6741 Inzucht auf Murphy's Law|74643024|2026-12-28
+551|7. DV 06367-26-6770 Vollgeschwister zur 1. Besten Jungtaube im RegV 406|74645667|2026-12-28
+551|30. So. Little Rico, Kallen x To. 1. As Vogel, 3x 1. KK, E. Schlüter|74678282|2026-12-28
+551|152: HIGHLIGHT! Aus Bruder Goed Grijs x Enkelin El Zarka  Eltern orig. Leideman|75547561|2026-12-28
+551|24-666 V Sohn 262 x 888 (To. Anton Feldotto) aus unserem Stammpaar|75677319|2026-12-28
+551|90 DV-08897-3103 SG Steffl 126. Konkurs Finale 435 km / 38. Semi-Finale 303 km|76333822|2026-12-28
+551|1128 W Highlight Direkte Tochter Wonderboy´s Enoog x Tochter Wonderboy|77954131|2026-12-28
+550|445: Sohn Allround Finn / To. Ricky x Tochter Dark Ace / Finn`s Tetske 54|78006407|2026-12-28
+550|04391-26-1119 - aus So. Best Kittel II x To, di Caprio 2657|78018415|2026-12-28
+550|3 Double Best Kittel Sotter Markus|76492224|2026-12-28
+550|Pos. 19) 986 - Schwester = 3. ASTAUBE Talent Quatro 2026 geg. 1809 Tauben|77116888|2026-12-28
+550|1473, V. - 601, 4 x 1. Konkurs x 679, Enkelin Geeloger x Wels-Täubin|77224559|2026-12-28
+550|26-1268 V?: Blaue Crimson 1717 x Roeper 59 MEGA ZUCHTPAAR - Highlight!!!|75732051|2026-12-28
+550|Kotband Sitzregal 60 Sitzplätze|75804758|2026-12-28
+550|B-24-7988 V Bruder Fran 1. World BEST PIGEON Mittelstrecke ´25 orig. Herbots|76220226|2026-12-28
+550|708 W - Sohn x Tochter Stammvogel 121 - Vater zum besten jährigen Hessens!!|73646029|2026-12-28
+550|871 V - Sohn Gigantenpaar x Halbschw. 3e Ace Giewont - Steffl/Helios|73646220|2026-12-28
+550|Sohn 864 top Vererber bei Hartmut Will|73925993|2026-12-28
+550|3e Final 670 km - 8e ACE Pigeon - CZ-26-032-773 - Team Jiri Konopik|74109742|2026-12-28
+550|77e Final 670 km - RO-26-0958326 - Team Bucovina Colnic OLR|74160678|2026-12-28
+550|DV 09021-22-1143 V INBREED BLAUWEN WINTERJONGEN Original Rolf Huchthausen|74423962|2026-12-28
+550|25. 2. Bester Jähriger RegV´25 X Dark Fiene, 3. Nat. AS Weib. ´25|74769442|2026-12-28
+550|Benefizauktion: 01943-26-1030, Original Zg. Flitsch/Ronsdorf|74914809|2026-12-28
+550|NL-1702367 V Reiseas 18 Behrens/ Böllstorf x 671 Toppaarung So Kittel x To Sagan|75037482|2026-12-28
+550|3 DV01769-26- 270 V Dirck van den Bulck Sohn Greipel - Enkel Kittel|75312739|2026-12-28
+550|POS. 12 Olaf Dreischoff Sohn Der Fallengelassene x Tochter Der Fallengelassene!!|75359479|2026-12-28
+550|15 DV01769-26- 1043 W Bolt - Sohry Do. Sky Fighter|75410626|2026-12-28
+545|POS. 21 Team Eijerkamp direkt aus orig. Willem de Bruijn!! Truth x Scoop!!|75360872|2026-12-28
+545|1216V: aus HUMPHREY orig. Gebr. Leideman x Vollschwester 349, 3x1. Konkurs|76012240|2026-12-28
+536|25-5334 W Enkelin Die Leide orig. Neuhaus selbst 1. RegV vs. 1.156 Tb. 507 km|77924418|2026-12-28
+535|Pos.7 422 V Sohn IBRAHIMOVIC mit 50/35 !|77238051|2026-12-28
+535|Pos.18 492 W Tochter RV Bester 442! Spitze 5 mit 50er Farbauge!|77242907|2026-12-28
+535|547 Simon Wolf Thomas 6 Littel Miss Nikki|76489997|2026-12-28
+535|1192W: direkt aus KLEINER DIRK, 1.bester Vogel RV bei Wolfgang Roeper|75395108|2026-12-28
+535|Original Günter Prange Tochter 1333|73727993|2026-12-28
+535|01182-22-409 W Direkte Tochter Zuchtass Sweet Orig. Rainer Schwarte|74659849|2026-12-28
+534|04391-26-1131 - aus Vollbruder RICO X To. Little RICO - Spitze - Spitze -|78018653|2026-12-28
+530|DV 04391-22-1287 W Enkelin Olympiade 16 und AS-Vogel B-6241|77532237|2026-12-28
+530|407 W Spitzen Reiseweibchen fliegt insgesamt 38 Preise mit dem 1,2,2,5,5,5,7,9,9|77954545|2026-12-28
+530|9.) 26-4500 Sohn Olympic Rico x Tochter Little Rico|74159101|2026-12-28
+530|2. Konkurs Team Aschaffenburg 05145-26-23 fliegt 4/3 Preise|73863074|2026-12-28
+530|Heinz Hilleke Tochter des 85 x Tochter 394|73497744|2026-12-28
+528|01182-22-683 W Direkte Tochter Zuchtass Henry Orig. Rainer Schwarte|74661229|2026-12-28
+528|1233W: aus Enkel CRACK 19/ACE 820 x Halbschwester 15+44+50. AS-Weibchen BRD|76116962|2026-12-28
+528|1234W: aus Enkel CRACK 19/ACE 820 x Halbschwester 15+44+50. AS-Weibchen BRD|76117906|2026-12-28
+527|24-680 V Sohn 262 x 3161 (Great One x To. Blue King I) Schlechtriem|75672729|2026-12-28
+526.99|14. 297 W Rarität eine direkte Tochter Biturbo!!!|75157123|2026-12-28
+526|5. Halbgeschw. 1. Nat. AS Junge ´26: Bruder Olympic Leonie X Tochter Little Rico|74765521|2026-12-28
+526|757 Sohn The King x The Queen X Inzucht Kassboer org. Kornelius Highlight|73651824|2026-12-28
+526|04972-23-353 V - Sohn 339 Original Heinz Bindacz|73675071|2026-12-28
+526|2e Final 670 km - UA-26-1949647 - Team Zabara Ivan|74109929|2026-12-28
+526|966 W - Sohn Gigantenpaar x Tochter 11e As-Vogel Corabia - Steffl/Koch|75761119|2026-12-28
+526|21-1100 V Sohn Wonderpair 387 x 230 orig. Vollmer-Vorspohl Rarität!!|76200917|2026-12-28
+526|22-500 W Blue Ace 555 x To. Crack 19 orig. Vollmer Vorspohl Traum in Federn!!|76207739|2026-12-28
+526|Grijs 556 - Super Top - Sohn x Tochter Olympic Rico|76542031|2026-12-28
+526|162 V - Sohn De Gus x Tochter De Gus - Dirk de Beer - HIGHLIGHT|77015844|2026-12-28
+526|0901-25-2001 W Stammvogel GIGOLO x To. GIGOLO Orig. Pahl|76709201|2026-12-28
+526|608 W Traum Verpaarung aus Sohn x Tochter Wonderboy´s Enoog|77951544|2026-12-28
+526|566 V Sohn Stammpaar 970x2040 5 Geschwister fliegen 1. Konkurse|77953727|2026-12-28
+525|01699-21-1726 V Direkt aus AS Leide Orig. Neuhaus & Sohn|76732701|2026-12-28
+525|Spendentaube NL-26-8274628 von Jo & Florian Hendriks|77112525|2026-12-28
+525|2409 V Direkt aus Olympic Supercrack 209 x Reiseas 66 Orig. Nieland|77153340|2026-12-28
+525|Pos.3 5535 W 50/50 mit 12/12!! Einmalig!! Top-Zuchtweibchen!|77205012|2026-12-28
+525|1503, V. - 680, Sohn Stammpaar 329 x 900 x 983, Tochter Geeloger x Wels-Täubin|77223823|2026-12-28
+525|1533, V. - Zuchtas 477 x 1640, Halbschwester 947 - 6. As-Vogel BRD|77233222|2026-12-28
+525|1462, V. - 839, Enkel Bliksem x NL 24/172, Schw. zu 1. Konkurs Halbfinale AGR|77233893|2026-12-28
+525|Pos.9 6208 V SPITZENFLIEGER! NUR SPITZE! Sohn GERD KITTEL!|77238750|2026-12-28
+525|Original G. Prange - Halbschwester weltbeste Taube 1037|77298737|2026-12-28
+525|01699-21-1510 blau V. orig. Wolfgang Roeper|73196290|2026-12-28
+525|14.) 05060-22-336 V. Empfehlung! TOP Zuchtvogel aus 940 x Halbschwester|73757163|2026-12-28
+525|31.) 05060-26-298 Sommerjunges, Vater 940 kostenlos hierzu, Highlight !!|73817631|2026-12-28
+525|127 Arne Mathiscig 1. Kk. im Finale Alpers x Drömlingsfighter|73917444|2026-12-28
+525|3. 26-1650 V Leideman Pei Jun x Connor x Gebr. Leideman Inz. Crack 19|74049856|2026-12-28
+525|692 V - Direkt aus Sohn Finn x Enkeltochter Thomas 6 - Van Gaver/Kornelius|75894306|2026-12-28
+525|1.)09835-26-701 V Inzest Double ROMARIO HIGHLIGHT|75910956|2026-12-28
+525|Pos. 12, 416 Leidemann Goed Grijs / Olympic Wolfgang / Antar !!!|76022853|2026-12-28
+525|1224W: aus HALF CRIMSON x KIMBERLY, 2.AS-Weibchen Rheinland|76105797|2026-12-28
+525|23-3242 W Speedy Blue 2x 1. Konkurs vs. 3.915 & 861Tb. und vielen Spitzenpreisen|76208731|2026-12-28
+525|14 PT-6008300 Pedro Porto 32. Konkurs. Finale 435 km / 9. konkurs 196 km|76322366|2026-12-28
+525|Neuhaus u. Sohn|76369058|2026-12-28
+525|0825-26-801 V Vielleicht der letzte Sohn aus dem Topvererber Super 1179!|76391509|2026-12-28
+525|306 W.. Hurricanx NL-300 Leideman TOP !!|76430694|2026-12-28
+525|39e Final 670 km - 5e ACE Pigeon - RO-26-0367836 - Team Premiu Pijon|74104842|2026-12-28
+525|37e Final 670 km - 6e ACE Pigeon - UA-26-1613628 - Team Hariahyi Victor|74105081|2026-12-28
+525|Pos.18, 176 Prange/De Bruijn fl. 6 Preise Gesamt !!!|74194713|2026-12-28
+525|6.)0516-26-420 W aus Hurrican x Fieneke 5000/fliegt 3 Preise mit 43.geg. 2035 Tb|74213712|2026-12-28
+525|1. Super Vererber 98, Nestbr GIGANT97 X Zuchtass 548, Schw. White Wizard|74492230|2026-12-28
+525|647aus Zuchtpaar Nr.1,Vollbruder760 fliegt 2026 13/13 Preise 1151 ASPUNKTE|74603961|2026-12-28
+525|285. Finale 550Km DV 09623-26-1934 SG Fuchs +Wolf|74612871|2026-12-28
+525|4. So. Little Rico, Kallen x Schw. 1. As Vogel Juli 24` E. Schlüter|74674020|2026-12-28
+525|Benefizauktion: 03318-26-867, Original Georg Fröhlingsdorf|74917482|2026-12-28
+525|5. Finale FCI 500km NL 26-8309892 Team Verl Manfred Weiner & Bernhard Bramsiepe|75018836|2026-12-28
+525|Käfig 10: CH-26-8847 W - Direkte Tochter KAIN, Sohn MESSI|75036449|2026-12-28
+525|Käfig 38: CH-26-9072 W - aus Sohn Invictus, Sebastian Cimpean|75037574|2026-12-28
+525|48. Finale FCI 500km NL-26-8309893 Team Verl Manfred Weiner & Bernhard Bramsiepe|75094910|2026-12-28
+525|53. Finale FCI 500km CH 26-8827 ZG Helios|75099524|2026-12-28
+525|551 V - 5e Derby Horodnic - direkt aus Tochter World Pair - Orig. Fam. Söllner|75315359|2026-12-28
+525|80 W - To. World Pair - Sohn Halb. Messi x Superstargirl - Orig. Fam. Söllner|75387565|2026-12-28
+525|14. AS Weibchen BRD 2025 -1005 ASP 1., 3., 5., 5., 5., 8., 9., 9, x Porsche 911|75413909|2026-12-28
+525|Tochter 14. AS - Weibchen BRD 2025 13/11 mit 1-3-4-6-7-7. x Super 333!|75414074|2026-12-28
+521|1584, W. - 1692, 13 Pr. 11. As-Vogel BRD x 864, Schwester 947, 6. As-Vogel BRD|77235022|2026-12-28
+520|19 DV01769-26- 1154 V Dirck van den Bulck - Kittel Inbreed|75317189|2026-12-28
+515|6262 W Superstar 800 x Tochter NL-514 Uncle Goed Grijs – Schwester 6 Pr & 536 As|77935139|2026-12-28
+515|952 V Highlight Direkter Sohn Wonderboy´s Enoog x Tochter Miss Kelly 13x1e|77961418|2026-12-28
+511|4.) 06599-24-4065 V Sohn Olympic Rico x Tochter Olympic Rico|75227983|2026-12-28
+510|06832-25-330W Linie Gold Olympic Queen10/10 990,95 ASP. x Rosi Best Westfalen|77619365|2026-12-28
+510|30.) 05060-26-295 Vater 1071 fliegt in 2 Jahren 23 Preise mit 3 x 1. Preis|73783938|2026-12-28
+507|03401-26-617 V - SG Gerd-Heiner & Seb. Schröder, 10. Verbandsmeister in 2026 !!|75506272|2026-12-28
+506|Pos. 19 777W Aus SuperzuchtV. NL540 orig. Leide x NL310 direkte To. BODO X LEA!|73511604|2026-12-28
+506|Pos. 26 770 W Direkt aus Sohn x Tochter vom Stammpaar 911/260!|73586156|2026-12-28
+505|Pos. 24 816 V Direkt aus SuperZV. SOHN JET Orig. Leide x To. Connor Orig. Leide!|73507738|2026-12-28
+505|14. FCI Finale 505Km DV-02733-26-3335 Familie Soellner|73720219|2026-12-28
+505|Käfig 26: CH-26-9076 W -Halbgeschwister 1. Pr. Algarve Great D. Semifin. 328 km|75037133|2026-12-28
+505|A 24-307-91 W Gezüchtet von Oswald Kabelik|75549315|2026-12-28
+505|DV-8528-25-723 W Top Reiseweibchen (26:13/10 Pr. 7. b.jährige RV)|75684081|2026-12-28
+503|06336-24-1 W - Vollschwester 282Fliegt 13/13 Preise und 1.Konkurs Wien 680 km|73676005|2026-12-28
+502|18- BE18-6133362 Original Dr. Fernand Marien Top Vererber|73671100|2026-12-28
+502|06046-22-101 W Direkte Tochter Stammvogel Der Fallengelassene Orig. Dreischoff|76743005|2026-12-28
+501.01|09118-21-353W 2024 12/12 Preise|73843347|2026-12-28
+501|2. So. 1037x515 G. Prange x To. White Wizard, Kallen|74673909|2026-12-28
+501|23. So. Golden 285 (1+9 Nat. AS+Olympiagold) X To. Dream FINN - Schw. 1. vs 1471|74769187|2026-12-28
+501|Pos.21 3659 V Doppelenkel SOFIA-PAAR! Aus 2 Top-Vererbern!|74924010|2026-12-28
+501|Käfig 17: 01777-26-882 M - direkt aus Topvererber Braveheart 390|75036649|2026-12-28
+501|21.)0776227 W aus 2 orig. Hallmann, Sohn ROMARIO x Enk. ROMARIO|75916462|2026-12-28
+501|04159-26-544 W Doppelenkelin B-07-043 (Letzte Chance! Kind 256)|75570920|2026-12-28
+501|Pos. 10) 7686-26-527 Eltern fliegen 5 x 1. Konkurs !!!|75462926|2026-12-28
+501|49. FCI Finale 505Km PL-074-26-6106 Arkadiusz Dysarz|73729069|2026-12-28
+501|02867-24-691 V 4. beste Jungtaube Regional 8/8 Preise 674 Asp. Orig. Arning|76806878|2026-12-28
+501|Pos. 2 ( 98 W ) Aus Originalen von den Gebrüdern Leidemann Goed Grijs x Crack 19|77542774|2026-12-28
+501|Pos.25 ( 197 W) Aus Originalen von den Gebrüdern Leidemann Goed Grijs x Crack 19|77727281|2026-12-28
+501|999 W - Sohn My Murphy x Tochter Blue Murphy - Willem de Bruijn - LETZTE CHANCE|77869966|2026-12-28
+500|412: Halbbr. JAMIE - 1. Olympiadetaube FOND 2024 x To. Dark Ace / Finn´s Tetske|77915368|2026-12-28
+500|6228 W Sohn Leide orig. Neuhaus x Queen Rico 3 x 2. Preis Beste Jährige RegV 416|77929504|2026-12-28
+500|1111 V Highlight Direkter Sohn Wonderboy´s Enoog Orig. Manfred Schuh|77951786|2026-12-28
+500|342 W Orig. Kaisers G.M Geschw. fl. u.a 11/11, 11/11 bestes jähriges Weibchen|77952372|2026-12-28
+500|Sohn JUNIOR CRACK, Vater 15., 30., 44. AS-Weibchen Verband|77319970|2026-12-28
+500|26-144, 1.beste Jungtaube RV, FG, RegV. Gruppe Süd, RegV. 6/6 Pr. 561,38 As-p.|74432639|2026-12-28
+500|22. Supersohn GIGANT 97 X 1. RV+FG Beste 2024 (1.,2.,3. Konk!)|74768946|2026-12-28
+500|28. Geschw. 8.+14. Nat AS Junge´26 - Di Caprios Kannibal X Schw. Olympic Louisa|74769768|2026-12-28
+500|29. So. Golden285,1+9 Nat. AS+Olympiagold X DIE 2238, 17. Nat. AS Weib + 1. RegV|74769873|2026-12-28
+500|32. Halbgeschw. 1. Nat. AS Junge ´26: Br. Olympic Leonie X Tochter Little Rico|74770352|2026-12-28
+500|2.) Aus Sohn ROMARIO x Doppelenkel ROMARIO|74829503|2026-12-28
+500|03294-24-405 V Enkel Olympic Wolfgang Orig. Peter Rager|74984397|2026-12-28
+500|15. 299 W Turbo x Enk. Sagan|75158468|2026-12-28
+500|17. 728 V Doppelenkel Olympic Rico|75169005|2026-12-28
+500|Uncel Goed Grijs x Halbschwester Goed Grijs Leidemann|75396486|2026-12-28
+500|07069-23-1021 SgR5 Zucht Sohn 523x524|75437219|2026-12-28
+500|06579-20-199 W Tochter Pokerface 26 Orig. Nils Gerdemann|76743537|2026-12-28
+500|Halbschwester 1037|76873698|2026-12-28
+500|Direkter Sohn Anton - Original Feldotto|76965786|2026-12-28
+500|Pos.2 887 W HIGHLIGHT! Direkt Tochter Geschuptter Zillekens!! 50/35!|77204600|2026-12-28
+500|26 2070 V Ausnahmevererber 262 x Jane (3x 1. , 6. vs. 23.260 Tb)|77554010|2026-12-28
+500|OLYMPIC HANS|49931880|2026-12-28
+500|01769-25-1178 V Orlando 074 x Tochter Blue Best Kittel orig. A. Drapa|73389031|2026-12-28
+500|06599-23-2226 ( 6/6 Pr - 5 beste RV 407 Pkt ) Inzucht Pitbull x Doppelenkel Rico|73644746|2026-12-28
+500|991 W - Sohn Messi x Super Zuchtweibchen Go Messi Go - Original Fam. Söllner|73682198|2026-12-28
+500|77. FCI Finale 505Km DV 09478-26-388 AMG Team|73734608|2026-12-28
+500|04005-17-314 V Bleibtreu-Podscharly, Sohn Stammpaar 886 x 821|75491019|2026-12-28
+500|NL 21-1040514 W Damore 514 fliegt bis 2025 50 Preise|75506538|2026-12-28
+500|693 W - Direkt aus Sohn Finn x Enkeltochter Thomas 6 - Van Gaver/Kornelius|75893828|2026-12-28
+500|01022-17-99 V Sohn Anton SG. Feldotto|75975151|2026-12-28
+500|SPZ 7 Weibchen !!! 8. Vollgeschwister fliegen einen Ersten Konkurs !!!|76009925|2026-12-28
+500|1214V: aus Vollbruder OLYMPIC BLUE PRINCESS x 15.AS-Weibchen BRD 2023|76010236|2026-12-28
+500|86 PL-0308-1774 Dawid Rzadkowski 103. Konkurs Finale 435 km / 10. As Taube|76333409|2026-12-28
+500|329 W. Inzucht 217 TOP !!|76379816|2026-12-28
+500|0825-26-1002 V Aus Enkel Viton mal To. Goed Grijs (Leideman)!|76391728|2026-12-28
+500|OLYMPIC HANS|76442776|2026-12-28
+500|NL-21-1375176 Top Inzucht Enkelin vom KITTEL|73869282|2026-12-28
+500|6e Final 670 km - RO-26-020337 - Team Badin Vasile|74109321|2026-12-28
+500|82e Final 670 km - 01005-26-322 - Team Daniel Cirimpei|74161562|2026-12-28
+500|65. Finale 550km UKR 2026-3374801 Pavlo Yurkevych 19. As-Taube|74065320|2026-12-28
+498.55|0825-26-1032 V Das Highlight! Ein Sohn Leonardo, 5x 1.Konkurs!!|76392132|2026-12-28
+495.85|Pos.5 ( 174 W ) Aus Sohn Raissa x Aura von Aturo x Tila Gebr.Leideman|77552664|2026-12-28
+495|BELG 21-2110392 – ORIGINAL MICHEL LOSSIGNOL – DIREKTER SOHN OLYMPIC 442 × KIM|77417281|2026-12-28
+490|434: Aus Sohn Yan / Claire x Schwester Claire - 3 x 1. Konkurs Gebr. Leideman|77990332|2026-12-28
+490|734: TOP!! Sohn Porsche911/Louise x Tochter Prince Porsche, Original PEC|77589956|2026-12-28
+490|1220W: aus Vollbruder MISS BEAUTIFUL x KASANDRA, 13 Preise mit 1.KK|76101592|2026-12-28
+490|1228V: aus Bruder OLYMPIC MAGIC, 1.AS-Vogel BRD 2025 Team Kallen|76112480|2026-12-28
+490|18. Finale 550km UA-2026-777-400 Viacheslav Boichev|74045407|2026-12-28
+485|24-650 W Tochter 262 x 888 (To. Anton Feldotto)|75581729|2026-12-28
+485|106. FCI Finale 505Km PL-0231-26-10640 Maziarz Racing Team|74902405|2026-12-28
+481|13. Super Derby 650km UKR-26- 2296672 Team Kushnir Oleg 1 As-Taube|74081733|2026-12-28
+480|237: Enkel Anton mit Regionalsieg gegen 7.000 Tauben x Tochter Anton  Inzucht!|75546248|2026-12-28
+480|25-1104 W Tochter 262 x 888 (To. Anton Feldotto) aus unserem Stammpaar|75616714|2026-12-28
+480|DV 01245-26-447 Weibchen 1.Konkurs Finale 1.Astaube, Frankenlandmeister|73898739|2026-12-28
+471|418: Aus Sohn Romulus x Tochter Romulus -1. Nat. As-Taube Kurzstrecke 2022|77921577|2026-12-28
+470.01|Cristiano - New Crimson x Fata Morgana Leideman Pur|76465270|2026-12-28
+470|351 V Direkt aus Stammvogel 339 x AS-55 Original Heinz Bindacz|73497390|2026-12-28
+470|83e Final 670 km - CZ-26-0329-231 - Team Jiri Konopik|74161747|2026-12-28
+470|112e Final 670 km - RO-26-020338 - Team Badin Vasile|74165674|2026-12-28
+470|Doubel Porsche 911|74262060|2026-12-28
+470|18. So. MAYA, 5. Nat. AS Weib. ´25 X Vollschw. Olympic Louisa/ Queen Victoria|74767919|2026-12-28
+470|585, V. - 22/880, Sohn Nestbr. Goed Grijs x 23/799, Tochter Nestbr. Goed Grijs|74827117|2026-12-28
+470|Pos.17 3649 V Doppelenkel D-KOPPEL! Top-OLR Zuchtpaar!|74923691|2026-12-28
+470|06427-26-1210 V - Fr. Simonsmeier, aus dem besten Zuchtvogel des Schlages|75511807|2026-12-28
+470|24-671 W Tochter 262 x 3161 (Great One x To. Blue King I) Schlechtriem|75610929|2026-12-28
+470|Pos.2, 60 Bulck Blizzard King Kittel 1. Nat. ACE KBDB, 2. Olympic ACE 22 !!!|76019481|2026-12-28
+470|04972-24-735 W Super Tochter aus 60 x AS 165 Orig. Heinz Bindacz|76742476|2026-12-28
+470|Spendentaube 02930-26-193 von Rudi & Regina Heinen|77109223|2026-12-28
+466|1392 V Sohn des Top Zuchtvogels 388 x Tochter Wonderboy´s Enoog|77962069|2026-12-28
+466|26.Sohn Olympic 495 (46 Preise/52 Einsätze, 4.112,59 As) – W. Roeper|78085162|2026-12-28
+465|1210W: aus 1. bester Vogel RegVGruppe x Vollschwester MISS BEAUTIFUL|76008660|2026-12-28
+465|Enkelin Gus Leo Heremans|73413646|2026-12-28
+465|76. FCI Finale 505Km Portugal-26-6046436 Lixboa Summer Race|73734426|2026-12-28
+464|Pos. 2 757 V Direkt aus Zuchtass NL832 orig. Leide mit 9x1. Konk. x NL316Claire|73507003|2026-12-28
+462.51|1591, W. - Schwester zu 01181-24-888: 11 Pr. u. 2.-bester Jähriger RV-Vogel|77234725|2026-12-28
+461|733: TOP!! Sohn Porsche911/Louise x Tochter Prince Porsche, Original PEC|77585800|2026-12-28
+460|W 04750 26 939 Schwestern 2026: 14/14 + 13/14 2025: 14/14 + 13/14 3 x 1. Preis|73179735|2026-12-28
+460|8. FCI Finale 505Km DV-06145-26-1278 Team ZG T&T|73719115|2026-12-28
+460|67. FCI Finale 505Km DV 04398-26-681 Team High Five|73732746|2026-12-28
+460|DV 09024-26-365 W Chleo aus Calimero x Lolita|73474904|2026-12-28
+460|27.) 07107-23-787 W., Dirk de Beer, aus Sohn x Tochter 147 Olympiade Siegerin|73783884|2026-12-28
+460|11.Konkurs Meyer, Stefan 01245-26-641 fliegt 4/3 Preise|73864870|2026-12-28
+460|34.Konkurs Team Kolrep, Heiko & Scheugl, Lothar 09542-26-55 fliegt 4/3 Preise|73884820|2026-12-28
+460|Highlight! Aus Sohn Little Rico|74033872|2026-12-28
+460|31. Super Derby 650km CZ-031-26- 873 Josef Bastl 57 As-Taube|74086220|2026-12-28
+460|8e Final 670 km - RO-26-0994711 - Team Tamas Catalin|74108994|2026-12-28
+460|15.) 06678-23-1899 V Sohn Halbbruder Olympic Rico x Enkelin Olympic Rico|74634762|2026-12-28
+460|2. DV 06367-26-6742 Inzucht auf Murphy's Law|74643722|2026-12-28
+460|3. So. Kugelblitz, 5x 1.KK, C. Smolis x Reiseass 410, 2x 1.KK|74673931|2026-12-28
+460|7. Doppelenkel Little Rico - 1. Nat. Olympic Kat. A ´26 - Enkel B162 & 1030!|74766082|2026-12-28
+460|NL-2026-1722698 ,,BLACK FINN,, V|75395561|2026-12-28
+460|23-459 V Bruder 262|75660434|2026-12-28
+460|25-1084 V Bruder zur Mutter Olympic Flash, Sohn fliegt 1. vs. 3276 Tb.|75679114|2026-12-28
+460|1215V: aus HUMPHREY orig. Gebr. Leideman x Vollschwester 349, 3x1. Konkurs|76011785|2026-12-28
+460|297 W. Tochter 226 x 520Günter Prange !! TOP !!!!|76442660|2026-12-28
+460|Sohn 043 Bindacz|76517962|2026-12-28
+460|0901-26-108 W Stammvogel GIGOLO x Tochter Azzurro Orig. Pahl|76722772|2026-12-28
+460|1582, V. - NL 20/547, Halbbruder Crimson x 527, Tochter NL17/777, Bruder JET|77234350|2026-12-28
+460|Pos.28 3969 W Aus Top-Paar 2095 x 4243!!|77296506|2026-12-28
+460|23 DV-02055-83 Matthias Bevermann 41. Konkurs Finale 435 km / 7. Konk. 246 / 14.|76323884|2026-12-28
+460|09728-19-142 W Enkel Witte Stijn Super Zuchtweibchen, Orig. Wolfgang Roeper|77452104|2026-12-28
+460|Pos. 20 · Homberg · DV-06559-26-175 W – Vollschw. 1. As-Taube BSI Juli 2026|77513991|2026-12-28
+460|26 2056 W 681 (So. Olympia 161 Lekscha) x eigenen Tochter|77551841|2026-12-28
+460|26 2197 W Schwester Olympic Flash (Enkel 262, Olympic Berta, To. Gigant 97)|77557795|2026-12-28
+460|08600-23-361 V Sohn Superfliegerin 4 Orig. Bernd Wulhorst|77889961|2026-12-28
+460|7.RegV-Siegerin – Tochter Nieuwe Kittel × Schwester Olympiade 008|78072811|2026-12-28
+459|15-556 V Sohn Anton orig. Feldotto = Opa Olympiavogel Nieland + 1 Jung|76224080|2026-12-28
+458|204: Vollbruder ist Vater zum 5. As-Vogel BRD 2025  Direkt aus Full House 279!|75546637|2026-12-28
+455|6229 W Superstar 800 x Tochter NL-514 Uncle Goed Grijs – Schwester 6 Pr & 536|77930042|2026-12-28
+454.44|277 V. Inzucht 217 ! Doppelenkel TOP !!|76427847|2026-12-28
+454.44|276 V. Inzucht 217! Doppelenkel TOP !!|76428040|2026-12-28
+452|6019 W Sohn Leide orig. Neuhaus x Schöne Kittel 3139w mit 2./4.060 Tb. 2./2.995|77924749|2026-12-28
+451.5|09118-21-302W fliegt 2x 1.Konkurs|73876250|2026-12-28
+451|POS. 13 Heinz Hilleke direkt aus Sohn Best Kittel II x Tochter OLYMPIC RICO!!|75359660|2026-12-28
+451|1070: Highlight: Sohn Olympic Rico x Tochter Olympic Rico, Orig. Gebr. Herbots|77454959|2026-12-28
+450|11-1971-22-4 V Highlight Sohn aus Supervererber 101 Concorde X NL14-1068248|73477968|2026-12-28
+450|V Video 26 844 Mutter 2026 14/14 984 AS-Punkte mit 3x 1.Preis mit Regionalsieg|73636779|2026-12-28
+450|34. FCI Finale 505Km PL-0281-26-18051 Klusinski & Chmielewski|73725573|2026-12-28
+450|17e Final 670 km - UA-26-777374 - Team Viacheslav Boichev|74107807|2026-12-28
+450|Aus Sohn x Tochter 1037 Prange 107|74264289|2026-12-28
+450|27. Super Vererber 98, Nestbr GIGANT97 X Zuchtass 548, Schw. White Wizard|74769658|2026-12-28
+450|25. 26-1737 W Orig.Leideman BODO x LEAxLate MonelloxRosa Orig. Leideman|74964617|2026-12-28
+450|Komplettanlage Tipes|75253979|2026-12-28
+450|1193V: direkt aus COSMO, 24. AS-Vogel Rheinland x 8.AS-Weibchen Rheinland 2022|75697505|2026-12-28
+450|DV 04702-26-879 ,,THOMAS 6,, W|75997364|2026-12-28
+450|1218W: aus Bruder TOP DREAM, Mutter 900, 2. AS-Weibchen BRD 2026|76014743|2026-12-28
+450|06009-26-1540 V Sohn AS 97 Team Kallen x Enkel AS 97 Team Kallen|76075283|2026-12-28
+450|❗INZUCHT PORSCHE 911 – Sohn Porsche 911 × Tochter Prince Porsche❗|76271418|2026-12-28
+450|1549-21-1155 W, Orig Vollmer/Vorspohl, direkte To. Pokerass 387, Mu.= To.Die 230|76339892|2026-12-28
+450| Olympia-Linien ·DV 03526-26-369 · Little Rico & Olympic Cleo Kallen x Neuhaus|78093583|2026-12-28
+325|Org. W. Roeper x Nachz.W. Roeper 03985-26-3511|73944742|2026-12-28
+325|85. Super Derby 605km DV-09392-26-5907 Rauss Christian|74233359|2026-12-28
+325|DV 07078-23-380 V Enkel KLAMPER !! Original R.Buddenberg|74428079|2026-12-28
+325|Original Manfred Meyerholz|74472430|2026-12-28
+325|6259 W New Kleine Gerard x Enkelin Schanulleke-Tochter in 2025 = 1.,2.,5.,6.,|77933811|2026-12-28
+321.66|Friedrich Schön - Olympic Rico x Leide Neuhaus & Sohn|74805114|2026-12-28
+321|W 04750 26 930 aus Sohn + Tocht de Schwate 787--> bringt 5 Regionalsieger !!!|75427586|2026-12-28
+321|Zuchtvogel Original Team Kallen|73845066|2026-12-28
+321|25 - Gutschein über 4 Jungtauben 2027 - M. u. M. Brede, RV Soest|77921952|2026-12-28
+321|Original Comb. Mantel|75608327|2026-12-28
+321|1197V: aus Vollbruder TOP DREAM, Mutter 900, 2.AS-Weibchen BRD 2026|75699698|2026-12-28
+320|08897.25.8827 V Doppelenkel Supervererber My Murphy, Original SG Steffl|75986283|2026-12-28
+320|312 W.Tochter 1525 TOP !!!|76443612|2026-12-28
+320|02056-26-400 W Sohn Frida x Tochter Advisor Orig. Wilfried Pape|76617022|2026-12-28
+320|@ 65, W. - Reiseas 446 x 639, Linienzucht Het Wonder, Peter Ortmann|73124360|2026-12-28
+320|@105 - 366, Vater 1.-WESTFALEN-Täubin x 72, Tochter Mega-Vererber 447|73924128|2026-12-28
+320|P16.High 26-135 Vat.177 Vat von Blaue ASS 88 x Mut.169 Mut von Blaue ASS 88.|74059744|2026-12-28
+320|824 Vater 1,1,2,3,4,4,6,9,12,13,15 Konkurs,77 AS Vogel BRD Mittelstrecke 2026|74604687|2026-12-28
+320|17.) 08525-24-182 V Super Sohn B-043 x Tochter B-043 Bindacz|74637156|2026-12-28
+320|436 Angela&Egon Maas Spitzenschlag Reg. 200 (Rudy Vandenabeele x Wondere Dirk)|74785171|2026-12-28
+320|06009-26-1555 V Sohn 990 Olympic Magic x To. Little Rico Team Kallen|75475102|2026-12-28
+320|23-500 W Tochter 262 x Miss GPS mit 104 Preisen 1:4 !!!|75561950|2026-12-28
+320|04159-26-534 V Doppelenkel B-07-043 x 1287|75569802|2026-12-28
+320|04159-26-589 W Direkt aus dem Superpaar Sohn B-07-043 x To. Pei Jun|75570635|2026-12-28
+320|8. Finale FCI 500km RO 26-0385536 OLR Horodnic|75019742|2026-12-28
+320|077-26-933 - Schimmel - von Thomas Schnappauf! Best of all Leidemann Ace!!|75214096|2026-12-28
+320|Pos.1 Jungtaube von Volkmar & Wolfgang Rupprecht|75262950|2026-12-28
+320|03317-26-960w Tochter aus dem Top-Zuchtpaar 2225 (Andalusier) und 806w|75338614|2026-12-28
+260|6-BE22-3094098 V Grizly G-Child Race Wonder Verstraete Piegons|73493997|2026-12-28
+260|237 V top Leideman aus So. Grizli Adams halbbr. RV beste jungtaube|73519277|2026-12-28
+260|35. FCI Finale 505Km DV-05138-26-30 Josef Kuser|73725844|2026-12-28
+260|35.) 06850-24-325 W., Herbert Jarosch, aus Sohn bestem Stammpaar|73817899|2026-12-28
+260|36.) 0666-25-99 W., Team Fuchs, aus Leistungstauben von Florian|73817916|2026-12-28
+260|20.Konkurs Team Wolfsschanze 09165-26-930 fliegt 4/3 Preise|73865885|2026-12-28
+260|Highlight Olympic Leo / Big Boss / To. Olympic Wolfgang 03985-26-3523|73935221|2026-12-28
+260|Hermes Jungtier Sitzregal mit Brutabteil|73997800|2026-12-28
+260|31. Finale 550km DV 03691-26-46 Team Aartal Herbornseelbach|74053929|2026-12-28
+260|46. Finale 550km DV-09999-26-15 Team Marquart & Sohn F3M|74059361|2026-12-28
+260|38. 26-1683 V Valegro 1.;2.;3.;3.;3.;4.;5.;kk. x Leideman Pei Jun x Connor|74093127|2026-12-28
+260|48. 26-1657 V Echnaton So. Supervererberin 858x 2x1.kk, 5.As-Tb. RegV.13/11Pr|74097827|2026-12-28
+260|19e Final 670 km - RO-26-117638 - Team Gheran Frsc - Tm|74107566|2026-12-28
+260|Platz 93. Team Gjema|74135223|2026-12-28
+260|06009-26- 1440 = Sohn Leide Neuhaus x To. Little Rico orig.Team Kallen|74158188|2026-12-28
+260|Orig. Fröhlingsdorf 164 W 1297 x 738 beides Top Reiseasse|74533874|2026-12-28
+260|205. Finale 550km CRO-26-03456 Lexman Team|74548179|2026-12-28
+260|07728-19-389 V TOP Zuchtvogel, Enkel Blauwe Staf x To. 11 Orig. Roeper|77455976|2026-12-28
+260|26 2186 W Schwester zur 1.RV, 1.TG u. 2 RegV beste Jgtb. 2025 und 2026|77555174|2026-12-28
+260|231 V Sohn Murphy Junior H.E.J.Eijerkamp x Br.Uranus x To.Jef W.d.Bruijn|77599783|2026-12-28
+260|295 V Halbbruder Murphy Law x Inzucht Uranus W.d.Bruijn|77645936|2026-12-28
+260|17. Georg Fröhlingsdorf|77662599|2026-12-28
+260|Pos.17 ( 249 V) Aus Originalen von den Gebrüdern Leidemann Goed Grijs x Crack 19|77685305|2026-12-28
+260|6237 V Sohn Claire orig. Leideman x Mutter 3111w= 2 RegV Siege 2025 & 3.,3.,3.,6|77930994|2026-12-28
+260|Pos.19, 540 Leidemann Inbreed EL-Zarka / Goed Grijs !!!|77947030|2026-12-28
+260|1346 W Aus Sohn Wonderboys´s Enoog x Reiseass 1390 fliegt in 4 Jahren 48 Preise|77956836|2026-12-28
+260|583 W Aus Sohn Wonderboy´s Enoog x Mutter fliegt jährig 10 Pr. mit 2x 1. Konkurs|77958789|2026-12-28
+260|04391-26-1191 - aus org. Tom van Gaver - Inbread FINN X Suprema|78019558|2026-12-28
+206|NL-323 V - Enkelsohn Goed Grijs x Linie Crack x Kld. Piraat - Gebr. Leideman|77042763|2026-12-28
+206|Chicago80|77388287|2026-12-28
+206|Original Püttmann Vogel Hurrican Super Dohmen|77510113|2026-12-28
+206|Prange - SOHN Jackpot ´509|77755903|2026-12-28
+206|Enkel Crack 19|77835036|2026-12-28
+206|Gutschein Torsten Noak|77862806|2026-12-28
+206|26 - Gutschein über 2 Jungtauben 2027 - M. u. M. Brede, RV Soest|77922050|2026-12-28
+206|6231 W Turbo Gerard Vater 3 x 1. x Schöne Kittel 3139w mit 2./4.060 Tb|77930376|2026-12-28
+206|32 - Gutschein über 2 Jungtauben 2027 - Heinz Leinkenjost, RV Delbrück|77962968|2026-12-28
+205.01|1234: Sohn Bruder x Schwester Porsche911 x Doppelenkelkin Porsche911, Orig. PEC|77584669|2026-12-28
+205.01|30.)NL-26-8288724 W fliegt 3 Preise / orig. Rainer Schwarte|74216529|2026-12-28
+205|8. Top-Zuchtpaar. Eltern 410 2x 1.KK, 526 1. KK REG usw...|74674256|2026-12-28
+205|Goed Grijs 7x1. + Inzucht Olympic Wolfgang 5x1., Aturo x Tila|74772685|2026-12-28
+205|1693 W Sohn New Carl Lewis Hardy Krüger x Enkelin Gigantenpaar SG Steffl|74773718|2026-12-28
+205|32.) Inzest aus Doppelenkel x Doppelenkel ROMARIO|74835330|2026-12-28
+205|26-54 V dir. Nr.1 So. Superstar 22 3000 AsP x Sw. 129 3 x1.KK W.Mundt|74945604|2026-12-28
+205|18. 26-1717 W Valegro 1.;2.;3.;3.;3.;4.;5.;kk. x Leideman Pei Jun x Connor|74962132|2026-12-28
+205|NL799V 20. RV AS Beste, 29. TG Beste Jungtaube 6/5 Preise, 1. vs. 3276 Tauben|74989107|2026-12-28
+205|84 W Enkel Mini 5x Preis Barcelona O.Schneider X Linie Thomas 6 & Sanjay C Göken|75013783|2026-12-28
+205|71 V Sohn Inzucht Sanjay X Enkel Porsche 911 PEC Enkel Best Kittel PIPA Breeding|75014318|2026-12-28
+205|7. Finale FCI 500km DV 02536-26-126 A. Alokla|75019528|2026-12-28
+205|26. Finale FCI 500km RO 26-001951 Cristi Duta|75027225|2026-12-28
+205|@ 246, W. - Reiseas 446 x Doppelenkelin Olympic Rico, Michael Dildrop|73123890|2026-12-28
+205|172 W top Leideman aus So. 909 Peter Rager|73438580|2026-12-28
+205|201 V top Leideman aus So. 909 x Enkelin Arturo x Tila super verpaarung|73464968|2026-12-28
+205|9- 1971-22-6 W Vater 1917-18-261 Fliegt 1,1,4,10,11,15,17 usw.|73493619|2026-12-28
+205|Bruder 323 fliegt in 4 Jahren 50 Preise|73495468|2026-12-28
+205|250 W top Leideman aus 2192 So. Takano Vollbr. des 4 AS-Weib. 2025 u, 3 AS 2026|73524378|2026-12-28
+205|178 W Sunjay 3 K. H. Koch x Enkelin Olympic Marion org. Norman Behrens|73645787|2026-12-28
+160|11. 286 W Enk. Best Kittel, Golden King, First Lady x Rudy, Super Romeo|75080875|2026-12-28
+160|POS. 2 Timo Becker direkt aus Stammvogel Mr. Paisley! X To. Super Yearling Geeri|75357642|2026-12-28
+160|427 W - Enkeltochter Golden Messi - Orig. Fam. Söllner|75386407|2026-12-28
+160|NL-366 W - Direkt Reiseass 18 - Behrens/Böllstorf x aus Kld. Kittel x Sagan|75466890|2026-12-28
+160|Vollbruder 1.AS-Taube Monat Mai BRD 21 x Tochter Spitzenflieger|75502623|2026-12-28
+160|04159-26-563 V Sohn B-07-043 x Doppelenkelin B-07-043|75561403|2026-12-28
+160|1427 W Double Finn H.Brinkmann x Enkelin Finn The best of OLR org. U.Franzsander|75602685|2026-12-28
+160|Org. Josef Kusser Kittel x Porsche|75659235|2026-12-28
+160|5.) 08525-26-107 W Doppelenkel Olympic Rico x Tochter Super Rico Couple|75750745|2026-12-28
+160|Ro 26-146435 F inbreed FINN|77048541|2026-12-28
+160|Leidemann Sohn 909 Rager x Best Kittel 62 Weibchen|77132921|2026-12-28
+160|DV-1408-26-139 W Alice Triple-RV 158 x DHT Olympic Gladiator|77222052|2026-12-28
+160|Orig. BOOK – MAESTRO 927 x Schwester KIM 7. Nat./24.617 – MURPHY’S LAW|77415725|2026-12-28
+160|SK-1319 V - 5e As-Taube AS Golden Race - Original MVDr. Bodnár L´ubo|77513204|2026-12-28
+160|NL26 716 V Heinz Meier Rahden|77544891|2026-12-28
+160|1118: Einmalig: Goed Grijs Orig.Leideman x Tochter Sagan Orig.Patrick Boeckx|77580790|2026-12-28
+160|Pos.18 (258 W) Aus Originalen Albert Derwa,Invictus x der Paulinlinie (Mon Amie)|77722803|2026-12-28
+160|Pos.32 (259 V) Aus Originalen Albert Derwa,Invictus x der Paulinlinie (Mon Amie)|77738569|2026-12-28
+160|Gutschein Thomas Schnappauf|77862387|2026-12-28
+160|29 - 1 Jungtaube 2027 - SG H.G.u.M. Krumtünger, Wadersloh|77962602|2026-12-28
+160|02539-26-193 – RARITÄT! Ganz eng gezogen auf die alten HUYSKENS-VAN RIEL!|78078989|2026-12-28
+140|1. 994 V Schwester Speddy Grizzle x Tochter Laurend (Leideman x Drapa)|76393214|2026-12-28
+140|3. 997 W Sohn Ragner x Halbschwester Maverick Halbschwester ( Andreas Drapa)|76394258|2026-12-28
+140|Kleine Wächter|76447604|2026-12-28
+140|Spendentaube SG Röntgen & Sohn - Weitstrecke|76528994|2026-12-28
+140|Pos.9 353 Highlight Sohn 339 x 55 Bindacz x Regiosiegerin AS 220 Bindacz|76657016|2026-12-28
+140|1718 V Sohn New Carl Lewis Hardy Krüger x Enklin Black Skyfall best Hardy Krüger|76775808|2026-12-28
+140|Big Boss Weibchen|76833401|2026-12-28
+140|190 W - Enkelsohn Di Caprio x Doppelenkelin Olympic Niels - Dirk van Dyck|77016033|2026-12-28
+140|Pos.11( 202 W) Direkt aus Sohn Kittel X Tochter ,,Lion King von Robby Soetewye|77647382|2026-12-28
+140|02803-26-1004 V Sohn Enkel Olympide x To. 5. AS-Vogel BRD Orig. A. Kirchmann|77813732|2026-12-28
+140|01549-21-1286 W Sohn Kleine Gerald x To. Blue Sky x Die 230 Orig. HBS|77814855|2026-12-28
+140|01549-26-2522 V Blauer Emil x Miss München Orig. Vollmer/Vorspohl|78049155|2026-12-28
+140|01549-26-2527 V Sohn Ferguson x Tochter Blue Ace Orig. Vollmer/Vorspohl|78049964|2026-12-28
+139.5|25-724 V: So. Crimson x Poker Queen Jung 6/6, jährig verletzt vor der Reise|75738784|2026-12-28
+138|763 V - Enkel Best Kittel x Pebbles x Enkelin Best Kittel II x Pebbles - PIPA|75892154|2026-12-28
+138|04872-26-1127 - Musiol, Marc; Va. 44. AS-V BRD x Mu. ist eine To. Olympia 412|77246455|2026-12-28
+138|19.) 08525-26-193 Doppelenkel Olympic Rico x Tochter Super Rico Couple|76900910|2026-12-28
+138|2883 W Enk. Uncle Goed Grijs x Enk. Viton Orig. Jannik Gövert|76577053|2026-12-28
+138|23-1006 V - Enkel Superstar 217|73791385|2026-12-28
+138|407 V - Sohn Di Caprio 257 x Enkeltochter Di Caprio - Heinz Hilleke|73835205|2026-12-28
+138|Gutschein 2 Junge 2027 von R. Hoven! Spitzenschlag im Reg.-V. 411!|75294437|2026-12-28
+137.99|219 V top Leideman aus So. 909 Peter Rager|73482953|2026-12-28
+136|Pos. 28 824 V aus Sohn 155 G.Kemmler x To. Stammpaar 911/260! TOP OLR!|73632709|2026-12-28
+136|109 W - Sohn Bruder Sanjay x Vollschwester Theseus - Original K.-H. Koch|73667023|2026-12-28
+136|23-863 W - Sohn 1037 mal 1077 mal Tochter 217|73794505|2026-12-28
+136|12-1971-22-5 W Vater 261 Fliegt 1,1,4,10,11,15,17Konk.aus 101 Concorde|73477868|2026-12-28
+136|26-300 Geh., 3.bester Vogel Bayern 12/12 Pr. 974 As-p. x 12/11 Pr. 814,62 As-p.|74085631|2026-12-28
+136|36. 26-1669 V Fynn 3x1.kk,m. 1.Regio 300 km 13/10Pr. x Hurrican 51/B-730|74093045|2026-12-28
+105|06559-24-4685 blau V. Sohn Artus orig. Kersting und Söhne|73076110|2026-12-28
+105|02951-22-171 blau V orig. Robert Kittel|73076655|2026-12-28
+105|06289-25-378 orig. Franz Lange|73196363|2026-12-28
+105|318 V ? Zuchtreife junge aus orig. u. nachzucht Tom & Marnik Van Gaver|77643445|2026-12-28
+105|323 W Zuchtreife junge aus orig. u. nachzucht Tom & Marnik Van Gaver|77645997|2026-12-28
+105|325 W Zuchtreife junge aus orig. u. nachzucht Tom & Marnik Van Gaver|77647317|2026-12-28
+105|20. Helmut Neutz|77662908|2026-12-28
+105|331 W Zuchtreife junge aus orig. u. nachzucht Tom & Marnik Van Gaver|77751601|2026-12-28
+105|336 W Zuchtreife junge aus orig. u. nachzucht Tom & Marnik Van Gaver|77753176|2026-12-28
+105|@ 2820, V. - 444, Enkel Stammpaar Elis x 1771, Enkelin 139: 2 x 1. RV-Täubin|77791868|2026-12-28
+105|@ 2736, V. - 371, Sohn Stammvogel 220 x 507, Enkelin 1906: 2. RV-Täubin|77792552|2026-12-28
+105|2. 05808-26-391V Sohn Joker x Black Sun X Enkel Super Zuchtpaar Egon Schlüter|77809709|2026-12-28
+105|10 - 1 Jungtaube 2027 - A.u.K. Mehling, RV Warstein|77818588|2026-12-28
+105|Gutschein Herbert Motte|77832228|2026-12-28
+105|Gutschein Brieftaubenfotografie Stockbauer|77832336|2026-12-28
+105|Doppel-Inzuchtenkel André, 1.Int Marseille 2015, Weitstrecke|77863888|2026-12-28
+105|5. 26-1811 V Leideman Pei Jun x Connor x Crack 19xRaissa Orig. Leideman|77870470|2026-12-28
+105|17 - 1 Jungtaube - Alfons Klaas, Rietberg|77898950|2026-12-28
+105|21 - Gutschein über 1 Jungtaube 2027 - SG Weisheit, RV Röhn-Feldatal|77899812|2026-12-28
+105|SG Schlucker - Tochter Olympic 71 x Orig. Geyskens/ Rik Hermans|77906166|2026-12-28
+105|Frank Hagedorn - 2 Jungtauben 2027 - 4.Deutscher Meister Jungtauben `26|77908907|2026-12-28
+105|34 - Gutschein über 2 Jungtauben 2027 - M.u.F. Korsmeier, RV Delbrück|77963221|2026-12-28
+105|37 - Gutschein über 1 Jungtaube 2027 - S.u.B. Bialas, RV Soest|77963534|2026-12-28
+105|42 - 1 Jungtauben 2027 - Heiner Kraienhorst, Rietberg|77964987|2026-12-28
+105|02539-26-191 – Sohn 261 (= 10x 1.) x 520 (7x 1.) x BIG BOSS (1. As-Vogel)!|78080848|2026-12-28
+105|02539-26-289 – Huyskens-Van Riel vom Feinsten!|78081312|2026-12-28
+105|02539-25-698 – Regionalsieger HARRY 1534 x 178 (= 73 Preise)!|78081864|2026-12-28
+105|Pos.10 HBS Sohn des 7. As-Vogels BRD National Ace – Greipel / Kittel|78110574|2026-12-28
+100|14.) Aus Enkel Olympic Niels x Enkel Die Helle mit 13/13|74832580|2026-12-28
+100|24.) Halbbr. 1.As Usedom, Van den Bulck x ZG Helios|74834495|2026-12-28
+100|27.) Aus Sohn 1.x1. As- Taube Usedom|74834795|2026-12-28
+100|33.) Direkt aus 1.As- Taube RV x 1.As- Taube RV|74835435|2026-12-28
+100|36.) Aus Enkel 514 Rotschalie x 1.As RV|74836041|2026-12-28
+100|37.) Aus Enkel 514 Rotschalie x 1.As RV|74836180|2026-12-28
+100|43.) Halbschw. 1.As Usedom, Van den Bulck x ZG Helios|74837034|2026-12-28
+100|45.) Rotschalie 4.&10. As Taube BRD x 2.As RV mit 6/6|74837297|2026-12-28
+100|46.) In Linie Rotschalie 514 x As-Tauben Linie BRD|74837395|2026-12-28
+100|55.) Aus 1. x 7. As Taube Usedom Weißschwanzlinie|74838451|2026-12-28
+100|Klasse Henry Vloemans Vogel|74854167|2026-12-28
+100|DV 09145-24-424 W FÜR OLR AUS GENESIS ELITE 1010 X VOLLSCHWESTER PATA PATA|74873860|2026-12-28
+99.51|Super Jungvogel aus Bindacz 22 x White Star Herbots /Roeper!!|74884581|2026-12-28
+99.5|02595-26-1730 W Vater: Sohn Stammpaar 1110 x 501|76385783|2026-12-28
+99.5|Olympic 495, Olympic Wolfgang , Magic Man Jr. , Little Rico , der 97 , die 957|73987918|2026-12-28
+99.5|37.)09835-26-625 V 86. As Taube mit 4/4 Preise/aus 2. x 4. As Taube Usedom – top|74217545|2026-12-28
+75|Tipes Lesegerät|77678037|2026-12-28
+75|3. 05808-26-406V Sohn Joker x Black Sun X Schwester 1501 2x 1.Reg.|77810942|2026-12-28
+75|10. 05808-26-377V Sohn Joker x Black Sun X Schwester 1501 2x 1.Reg.|77814968|2026-12-28
+75|11. 05808-26-379V Sohn Joker x Black Sun X Enkeltochter Olympiade 515 Prange|77815179|2026-12-28
+75|05 - Gutschein über 1 Jungtaube 2027 - SG Helfgerdt-Otte, RV Delbrück|77816842|2026-12-28
+75|13. 05808-26-371V Sohn Engländer H. Krüger X Tochter Westfahlens Nr.1|77834630|2026-12-28
+75|15. 05808-26-351V Sohn Joker x Black Sun X Schwester 1501 2x 1.Reg.|77835674|2026-12-28
+75|23. 05808-26-378V Sohn Joker x Black Sun X Enkeltochter Olympiade 515 Prange|77839171|2026-12-28
+75|471: Sohn Supervererber 676 (Klaas) x beste Schwester 6. AS Vogel BRD|77850450|2026-12-28
+75|Gutschein SG Cordes|77862666|2026-12-28
+75|Pos 9 ) 21 - 276 M. DE GUS  Dirk de Beer × Olympia 412  W. Roeper|77863103|2026-12-28
+75|39 - 1 Jungtaube - Team Schwarze+Laser, Gütersloh|77963794|2026-12-28
